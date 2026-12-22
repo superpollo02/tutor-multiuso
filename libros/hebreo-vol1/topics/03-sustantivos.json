@@ -1,0 +1,296 @@
+{
+ "id": "sustantivos",
+ "title": "Sustantivos, demostrativos y el artículo",
+ "minutes": 25,
+ "uses": [
+  "pronombres"
+ ],
+ "summary": "Masculino o femenino, singular o plural; *ze, zot, éle*; el artículo *ha-* y la pregunta *¿de quién?*",
+ "goals": [
+  "Formar el femenino y el plural de un sustantivo",
+  "Usar *ze / zot / éle*",
+  "Agregar el artículo *ha-* y decir *de quién* es algo"
+ ],
+ "blocks": [
+  {
+   "type": "text",
+   "simple": "Cada sustantivo es **masculino o femenino**, **singular o plural**. Muy a menudo el femenino termina en **־ָה** (*-á*) o en **ת**; el plural masculino en **־ִים** (*-im*) y el femenino en **־וֹת** (*-ot*) [^libro:p. 33].",
+   "detailed": "Cada sustantivo es **masculino o femenino**, **singular o plural**. Las pistas más comunes: el femenino singular suele terminar en **־ָה** (*-á*) o en **ת**; el plural masculino termina en **־ִים** (*-im*) y el femenino en **־וֹת** (*-ot*). Ojo: hay muchas excepciones, que aparecen más adelante [^libro:p. 33].",
+   "eli5": "Las palabras hebreas tienen \"colitas\": *-á* para una chica, *-im* para muchos chicos, *-ot* para muchas chicas."
+  },
+  {
+   "type": "table",
+   "head": [
+    "",
+    "Singular",
+    "Plural"
+   ],
+   "rows": [
+    [
+     "alumno",
+     "תַּלְמִיד *talmid*",
+     "תַּלְמִידִים *talmidim*"
+    ],
+    [
+     "alumna",
+     "תַּלְמִידָה *talmidá*",
+     "תַּלְמִידוֹת *talmidot*"
+    ],
+    [
+     "maestro",
+     "מוֹרֶה *moré*",
+     "מוֹרִים *morim*"
+    ],
+    [
+     "maestra",
+     "מוֹרָה *morá*",
+     "מוֹרוֹת *morot*"
+    ],
+    [
+     "amigo",
+     "חָבֵר *javer*",
+     "חֲבֵרִים *javerim*"
+    ],
+    [
+     "amiga",
+     "חֲבֵרָה *javerá*",
+     "חֲבֵרוֹת *javerot*"
+    ]
+   ],
+   "caption": "Género y número [^libro:p. 33, 37]."
+  },
+  {
+   "type": "heading",
+   "text": "Este, esta, estos"
+  },
+  {
+   "type": "text",
+   "simple": "**זֶה** *ze* = este/esto · **זֹאת** *zot* = esta · **אֵלֶּה** *éle* = estos/estas. Como no hay verbo *ser*, *Ze moré* ya significa \"Este es un maestro\" [^libro:p. 34-35]."
+  },
+  {
+   "type": "heading",
+   "text": "El artículo ha-"
+  },
+  {
+   "type": "text",
+   "simple": "\"El, la, los, las\" es uno solo: **הַ־** *ha-*, pegado a la palabra: *hamorá* (la maestra), *hatalmidim* (los alumnos). No va delante de nombres propios [^libro:p. 35, 44].",
+   "detailed": "\"El, la, los, las\" es uno solo para todos los géneros y números: **הַ־** *ha-*, pegado a la palabra: *hamits* (el jugo), *hamorá* (la maestra), *hatalmidim* (los alumnos). En hebreo no hay palabras de una sola letra: el artículo, la conjunción ו y las preposiciones de una letra **siempre se pegan** a la palabra que sigue [^libro:p. 35]. Los nombres propios no llevan artículo [^libro:p. 44]."
+  },
+  {
+   "type": "callout",
+   "kind": "key",
+   "title": "*Shel*: de quién",
+   "text": "**שֶׁל** *shel* = de (pertenencia): *aba shel Ruti* = el papá de Ruti. Para preguntar: **שֶׁל מִי?** *Shel mi haséfer?* = ¿De quién es el libro? [^libro:p. 35, 39]"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Hebreo",
+    "Español"
+   ],
+   "rows": [
+    [
+     "אִישׁ / אֲנָשִׁים *ish / anashim*",
+     "hombre / personas"
+    ],
+    [
+     "אִשָּׁה / נָשִׁים *ishá / nashim*",
+     "mujer / mujeres"
+    ],
+    [
+     "יֶלֶד / יְלָדִים *iéled / ieladim*",
+     "niño / niños"
+    ],
+    [
+     "יַלְדָּה / יְלָדוֹת *ialdá / ieladot*",
+     "niña / niñas"
+    ],
+    [
+     "סֵפֶר / סְפָרִים *séfer / sfarim*",
+     "libro / libros"
+    ],
+    [
+     "מָתַי? *matay?*",
+     "¿cuándo?"
+    ]
+   ],
+   "caption": "Pequeño diccionario: fijate que varios plurales son irregulares [^libro:p. 39-40]."
+  },
+  {
+   "type": "callout",
+   "kind": "mistake",
+   "title": "Plurales que no siguen la regla",
+   "text": "*Ish* → *anashim* e *ishá* → *nashim* no siguen el patrón *-im / -ot*. Aprendelos de a pares."
+  }
+ ],
+ "examples": [
+  {
+   "title": "Del singular al plural",
+   "difficulty": "basic",
+   "problem": "Pasá a plural: *talmidá tová*… mejor empecemos simple: *talmidá* (alumna).",
+   "steps": [
+    {
+     "text": "Es femenino (termina en *-á*), así que el plural lleva **־וֹת** *-ot*."
+    },
+    {
+     "text": "Sacá la *-á* y agregá *-ot*: *talmid* + *ot*."
+    }
+   ],
+   "answer": "תַּלְמִידוֹת · *talmidot*"
+  },
+  {
+   "title": "Demostrativo + artículo + shel",
+   "difficulty": "standard",
+   "problem": "Traducí: *Esta es la maestra de los alumnos.*",
+   "steps": [
+    {
+     "text": "\"Esta es\" = **זֹאת** *zot* (sin verbo).",
+     "why": "*Zot* es la forma femenina; *morá* es femenino."
+    },
+    {
+     "text": "\"la maestra\" = *ha* + *morá* = **הַמּוֹרָה**."
+    },
+    {
+     "text": "\"de los alumnos\" = **שֶׁל הַתַּלְמִידִים** *shel hatalmidim*."
+    }
+   ],
+   "answer": "זֹאת הַמּוֹרָה שֶׁל הַתַּלְמִידִים · *Zot hamorá shel hatalmidim.*"
+  },
+  {
+   "title": "Todo en plural",
+   "difficulty": "exam",
+   "problem": "Pasá a plural: *Ze hamoré shel hatalmid.* (Este es el maestro del alumno.)",
+   "steps": [
+    {
+     "text": "*Ze* (este) → **אֵלֶּה** *éle* (estos).",
+     "uses": [
+      "sustantivos"
+     ]
+    },
+    {
+     "text": "*hamoré* → *hamorim* (masculino: *-im*)."
+    },
+    {
+     "text": "*hatalmid* → *hatalmidim*."
+    },
+    {
+     "text": "*Shel* no cambia."
+    }
+   ],
+   "answer": "אֵלֶּה הַמּוֹרִים שֶׁל הַתַּלְמִידִים · *Éle hamorim shel hatalmidim.*"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "¿Cuál es el plural de *moré* (maestro)?",
+   "options": [
+    "morim",
+    "morot",
+    "morá",
+    "moreim"
+   ],
+   "answer": 0,
+   "why": "Masculino plural: *-im* → *morim*.",
+   "wrong": [
+    null,
+    "*Morot* es *maestras*.",
+    "*Morá* es *maestra*.",
+    "La terminación es *-im*, pegada a la raíz: *morim*."
+   ],
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "q": "¿Cómo se dice *la alumna*?",
+   "options": [
+    "hatalmidá",
+    "ha talmidá (separado)",
+    "talmidá ha",
+    "shel talmidá"
+   ],
+   "answer": 0,
+   "why": "El artículo **הַ־** se pega delante: *hatalmidá*.",
+   "wrong": [
+    null,
+    "En hebreo no hay palabras de una sola letra: *ha-* va pegado.",
+    "El artículo va antes, no después.",
+    "*Shel* significa *de*."
+   ],
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "q": "*Shel mi hasfarim?* significa…",
+   "options": [
+    "¿De quién son los libros?",
+    "¿Quién tiene libros?",
+    "¿Dónde están los libros?",
+    "¿Cuándo son los libros?"
+   ],
+   "answer": 0,
+   "why": "*shel mi* = de quién; *hasfarim* = los libros.",
+   "wrong": [
+    null,
+    "*Tener* se ve más adelante, con otra estructura.",
+    "*Dónde* es *eifo*.",
+    "*Cuándo* es *matay*."
+   ],
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "q": "*Zot* se usa con sustantivos femeninos singulares.",
+   "answer": true,
+   "why": "*Ze* masculino, *zot* femenino, *éle* plural.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "q": "¿Cuál es el plural de *ishá* (mujer)?",
+   "options": [
+    "nashim",
+    "ishot",
+    "ishim",
+    "anashim"
+   ],
+   "answer": 0,
+   "why": "Es irregular: *ishá* → *nashim*.",
+   "wrong": [
+    null,
+    "Sería la regla, pero *ishá* es irregular.",
+    "*-im* es masculino, y además es irregular.",
+    "*Anashim* es el plural de *ish* (personas)."
+   ],
+   "difficulty": "medium"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "זֶה · זֹאת · אֵלֶּה",
+   "back": "este · esta · estos/estas"
+  },
+  {
+   "front": "הַ־",
+   "back": "el, la, los, las (pegado)"
+  },
+  {
+   "front": "שֶׁל מִי?",
+   "back": "¿de quién?"
+  },
+  {
+   "front": "אִישׁ → אֲנָשִׁים",
+   "back": "hombre → personas (irregular)"
+  },
+  {
+   "front": "אִשָּׁה → נָשִׁים",
+   "back": "mujer → mujeres (irregular)"
+  }
+ ],
+ "keyPoints": [
+  "Femenino: *-á* o *-t*; plural: *-im* (m.) / *-ot* (f.), con excepciones.",
+  "*Ze / zot / éle* = este / esta / estos.",
+  "*Ha-* es el único artículo y va pegado.",
+  "*Shel* = de (pertenencia)."
+ ]
+}

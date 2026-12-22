@@ -1,0 +1,415 @@
+{
+ "id": "verbos-1",
+ "title": "El presente: primer grupo de verbos",
+ "minutes": 25,
+ "uses": [
+  "pronombres",
+  "donde"
+ ],
+ "summary": "La raíz de tres letras, las 4 formas del presente, y los verbos que pierden su letra del medio. Más: *¿A dónde? A…*",
+ "goals": [
+  "Explicar qué es la raíz (*shoresh*)",
+  "Conjugar en presente los verbos del primer grupo",
+  "Usar *le-/la-* y *leán?* con verbos de movimiento"
+ ],
+ "blocks": [
+  {
+   "type": "text",
+   "simple": "Casi toda palabra hebrea se arma sobre una **raíz** (*shoresh*, שֹׁרֶשׁ) de **tres letras**. Al conjugar, se le agregan prefijos y sufijos [^libro:p. 60].",
+   "detailed": "Casi toda palabra hebrea se arma sobre una **raíz** (*shoresh*, שֹׁרֶשׁ) de **tres letras**; las de cuatro son pocas. Al conjugar se agregan prefijos y sufijos a la raíz. El verbo tiene solo **3 tiempos**: presente, pasado y futuro, sin tiempos compuestos. Los verbos se agrupan según la composición de su raíz [^libro:p. 60].",
+   "eli5": "La raíz es como un juego de tres bloques de Lego. Con los mismos tres bloques armás *alumno*, *estudiar* y *Talmud*: cambian las piezas que les agregás alrededor."
+  },
+  {
+   "type": "callout",
+   "kind": "key",
+   "title": "El presente tiene solo 4 formas",
+   "text": "Masculino singular, femenino singular, masculino plural y femenino plural. La persona la dice el pronombre: *aní gar*, *atá gar*, *hu gar* (yo vivo, tú vives, él vive) [^libro:p. 60]."
+  },
+  {
+   "type": "text",
+   "simple": "El **primer grupo** tiene **ו** o **י** como letra del medio de la raíz, y en presente **esa letra desaparece**: raíz ג־ו־ר → *gar* (vive) [^libro:p. 60-61].",
+   "detailed": "El **primer grupo** tiene **ו** (vav) o **י** (yod) como letra del medio de la raíz. En presente y pasado **esa letra desaparece**: raíz ג־ו־ר → infinitivo *lagur*, presente *gar, gará, garim, garot*; raíz שׂ־י־ם → *lasim*, presente *sam, samá, samim, samot* [^libro:p. 60-62]. Las terminaciones son las mismas de los sustantivos y adjetivos: nada, *-á*, *-im*, *-ot*."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Verbo",
+    "Infinitivo",
+    "m. sing.",
+    "f. sing.",
+    "m. pl.",
+    "f. pl."
+   ],
+   "rows": [
+    [
+     "vivir",
+     "לָגוּר *lagur*",
+     "גָּר *gar*",
+     "גָּרָה *gará*",
+     "גָּרִים *garim*",
+     "גָּרוֹת *garot*"
+    ],
+    [
+     "venir",
+     "לָבוֹא *lavó*",
+     "בָּא *ba*",
+     "בָּאָה *baá*",
+     "בָּאִים *baim*",
+     "בָּאוֹת *baot*"
+    ],
+    [
+     "levantarse",
+     "לָקוּם *lacum*",
+     "קָם *cam*",
+     "קָמָה *camá*",
+     "קָמִים *camim*",
+     "קָמוֹת *camot*"
+    ],
+    [
+     "correr",
+     "לָרוּץ *larúts*",
+     "רָץ *rats*",
+     "רָצָה *ratsá*",
+     "רָצִים *ratsim*",
+     "רָצוֹת *ratsot*"
+    ],
+    [
+     "cantar",
+     "לָשִׁיר *lashir*",
+     "שָׁר *shar*",
+     "שָׁרָה *shará*",
+     "שָׁרִים *sharim*",
+     "שָׁרוֹת *sharot*"
+    ],
+    [
+     "poner",
+     "לָשִׂים *lasim*",
+     "שָׂם *sam*",
+     "שָׂמָה *samá*",
+     "שָׂמִים *samim*",
+     "שָׂמוֹת *samot*"
+    ]
+   ],
+   "caption": "Primer grupo en presente [^libro:p. 61-62]."
+  },
+  {
+   "type": "widget",
+   "widget": "conjugador",
+   "title": "Conjugador: primer grupo",
+   "props": {
+    "verbs": [
+     {
+      "es": "vivir",
+      "inf": "לָגוּר",
+      "infT": "lagur",
+      "f": [
+       [
+        "גָּר",
+        "gar"
+       ],
+       [
+        "גָּרָה",
+        "gará"
+       ],
+       [
+        "גָּרִים",
+        "garim"
+       ],
+       [
+        "גָּרוֹת",
+        "garot"
+       ]
+      ]
+     },
+     {
+      "es": "venir",
+      "inf": "לָבוֹא",
+      "infT": "lavó",
+      "f": [
+       [
+        "בָּא",
+        "ba"
+       ],
+       [
+        "בָּאָה",
+        "baá"
+       ],
+       [
+        "בָּאִים",
+        "baim"
+       ],
+       [
+        "בָּאוֹת",
+        "baot"
+       ]
+      ]
+     },
+     {
+      "es": "levantarse",
+      "inf": "לָקוּם",
+      "infT": "lacum",
+      "f": [
+       [
+        "קָם",
+        "cam"
+       ],
+       [
+        "קָמָה",
+        "camá"
+       ],
+       [
+        "קָמִים",
+        "camim"
+       ],
+       [
+        "קָמוֹת",
+        "camot"
+       ]
+      ]
+     },
+     {
+      "es": "correr",
+      "inf": "לָרוּץ",
+      "infT": "larúts",
+      "f": [
+       [
+        "רָץ",
+        "rats"
+       ],
+       [
+        "רָצָה",
+        "ratsá"
+       ],
+       [
+        "רָצִים",
+        "ratsim"
+       ],
+       [
+        "רָצוֹת",
+        "ratsot"
+       ]
+      ]
+     },
+     {
+      "es": "cantar",
+      "inf": "לָשִׁיר",
+      "infT": "lashir",
+      "f": [
+       [
+        "שָׁר",
+        "shar"
+       ],
+       [
+        "שָׁרָה",
+        "shará"
+       ],
+       [
+        "שָׁרִים",
+        "sharim"
+       ],
+       [
+        "שָׁרוֹת",
+        "sharot"
+       ]
+      ]
+     },
+     {
+      "es": "poner",
+      "inf": "לָשִׂים",
+      "infT": "lasim",
+      "f": [
+       [
+        "שָׂם",
+        "sam"
+       ],
+       [
+        "שָׂמָה",
+        "samá"
+       ],
+       [
+        "שָׂמִים",
+        "samim"
+       ],
+       [
+        "שָׂמוֹת",
+        "samot"
+       ]
+      ]
+     }
+    ]
+   },
+   "caption": "Elegí un verbo, tocá cada forma (si tu navegador tiene voz en hebreo, la escuchás) y respondé la práctica de abajo."
+  },
+  {
+   "type": "callout",
+   "kind": "tip",
+   "title": "Expresión",
+   "text": "**לָשִׂים לֵב** *lasim lev* = prestar atención (literalmente, \"poner corazón\") [^libro:p. 62]. Y **!זֶה יוֹם וָלַיְלָה** *Ze iom valaila!* = ¡Es el día y la noche! (¡qué diferencia!) [^libro:p. 65]."
+  },
+  {
+   "type": "heading",
+   "text": "¿A dónde? A…"
+  },
+  {
+   "type": "text",
+   "simple": "**לְאָן?** *Leán?* = ¿A dónde? Se responde con **לְ־** *le-* (a), y con artículo **לַ־** *la-*: *Labáit* = a la casa; *Lajaverim* = a los amigos [^libro:p. 66].",
+   "detailed": "**לְאָן?** *Leán?* = ¿A dónde? Se responde con **לְ־** *le-* (a, hacia), y con artículo se contrae en **לַ־** *la-*, igual que *be-* → *ba-*: *Labáit* (a la casa), *Labanc* (al banco), *Launiversita* (a la universidad) [^libro:p. 66].\n\n**Estático o dinámico.** *Be-* (en) es estática y va con verbos como *gar* (vivir). *Mi-* (de) y *le-* (a) son dinámicas y van con verbos de movimiento como *ba* (venir) [^libro:p. 65-66]."
+  },
+  {
+   "type": "callout",
+   "kind": "pattern",
+   "title": "Elegí la preposición por el verbo",
+   "text": "Verbo quieto (*gar*, vivir) → **be-**. Verbo de movimiento (*ba*, venir; *holej*, ir) → **mi-** (desde) o **le-** (hacia) [^libro:p. 65-66].",
+   "glance": "Quieto → *be-*; movimiento → *mi-* / *le-*."
+  }
+ ],
+ "examples": [
+  {
+   "title": "Conjugar",
+   "difficulty": "basic",
+   "problem": "Traducí: *Ruti vive en Tel-Aviv.*",
+   "steps": [
+    {
+     "text": "Ruti es femenino singular → *gará*.",
+     "uses": [
+      "verbos-1"
+     ]
+    },
+    {
+     "text": "\"en Tel-Aviv\" = *beTel-Aviv*.",
+     "uses": [
+      "donde"
+     ]
+    }
+   ],
+   "answer": "*Ruti gará beTel-Aviv.*"
+  },
+  {
+   "title": "Plural y movimiento",
+   "difficulty": "standard",
+   "problem": "Traducí: *Nosotras venimos de Haifa.*",
+   "steps": [
+    {
+     "text": "\"Nosotras\" = *anajnu*; femenino plural → *baot*."
+    },
+    {
+     "text": "Venir es dinámico; \"de\" = *mi-*: *miJeifa*.",
+     "why": "Haifa en hebreo empieza con ח; mirá el dato abajo."
+    }
+   ],
+   "answer": "*Anajnu baot meJeifa.* (חֵיפָה empieza con ח, así que lleva *me-*)"
+  },
+  {
+   "title": "Elegí todo",
+   "difficulty": "exam",
+   "problem": "Traducí: *—¿Dónde vives tú (m.)? —Yo vivo en Israel. —¿Y adónde corres ahora? —Al banco.*",
+   "steps": [
+    {
+     "text": "*Eifo atá gar?*",
+     "why": "*Gar* es estático: la pregunta es *eifo*."
+    },
+    {
+     "text": "*Aní gar beIsrael.*"
+    },
+    {
+     "text": "*Ulean atá rats ajshav?* (*u-* es \"y\" delante de ל)",
+     "why": "Correr es movimiento: la pregunta es *leán*."
+    },
+    {
+     "text": "*Labanc.* (*le* + *ha* + *banc*)"
+    }
+   ],
+   "answer": "*—Eifo atá gar? —Aní gar beIsrael. —Uleán atá rats ajshav? —Labanc.*"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "Forma de *lagur* para *hen* (ellas):",
+   "options": [
+    "garot",
+    "garim",
+    "gará",
+    "gar"
+   ],
+   "answer": 0,
+   "why": "Femenino plural → *-ot*.",
+   "wrong": [
+    null,
+    "*Garim* es masculino plural.",
+    "*Gará* es femenino singular.",
+    "*Gar* es masculino singular."
+   ],
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "q": "¿Qué letra desaparece en el presente de *lagur*?",
+   "options": [
+    "ו (la del medio)",
+    "ג (la primera)",
+    "ר (la última)",
+    "Ninguna"
+   ],
+   "answer": 0,
+   "why": "En el primer grupo se pierde la letra del medio, ו o י.",
+   "wrong": [
+    null,
+    "La primera queda: *gar*.",
+    "La última queda: *gar*.",
+    "Sí se pierde: ג־ו־ר → *gar*."
+   ],
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "q": "*Leán atem holjim?* pregunta…",
+   "options": [
+    "¿A dónde vais?",
+    "¿Dónde estáis?",
+    "¿De dónde venís?",
+    "¿Cuándo vais?"
+   ],
+   "answer": 0,
+   "why": "*Leán* = a dónde.",
+   "wrong": [
+    null,
+    "*Dónde* es *eifo*.",
+    "*De dónde* es *meáin*.",
+    "*Cuándo* es *matay*."
+   ],
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "q": "El presente hebreo tiene una forma distinta para cada persona (yo, tú, él…).",
+   "answer": false,
+   "why": "Tiene 4 formas (género y número); la persona la indica el pronombre.",
+   "difficulty": "easy"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "שֹׁרֶשׁ",
+   "back": "raíz (3 letras)"
+  },
+  {
+   "front": "גָּר · גָּרָה · גָּרִים · גָּרוֹת",
+   "back": "vivir en presente"
+  },
+  {
+   "front": "לְאָן?",
+   "back": "¿a dónde?"
+  },
+  {
+   "front": "לָשִׂים לֵב",
+   "back": "prestar atención"
+  }
+ ],
+ "keyPoints": [
+  "Raíz de 3 letras; presente de 4 formas.",
+  "Primer grupo: la ו/י del medio desaparece (*gar*, *sam*).",
+  "*Le-/la-* = a; *leán?* = ¿a dónde?",
+  "Verbos quietos → *be-*; de movimiento → *mi-*/*le-*."
+ ]
+}

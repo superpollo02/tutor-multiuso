@@ -1,0 +1,571 @@
+{
+ "id": "verbos-2",
+ "title": "El presente: segundo grupo y el relativo *she-*",
+ "minutes": 25,
+ "uses": [
+  "verbos-1"
+ ],
+ "summary": "El grupo más grande: *holej, cotev, lomed, oved*… con la O después de la primera letra. Más: *she-* (que) y la *-a* de dirección.",
+ "goals": [
+  "Conjugar el segundo grupo en presente",
+  "Formar infinitivos con *lee-* y *laa-*",
+  "Unir frases con *she-* (que)"
+ ],
+ "blocks": [
+  {
+   "type": "text",
+   "simple": "En el **segundo grupo** aparece una **O** después de la primera letra de la raíz: raíz כ־ת־ב → *cotev*, *cotévet*, *cotvim*, *cotvot* (escribe/n) [^libro:p. 67].",
+   "eli5": "Este grupo tiene una \"o\" que siempre aparece en el mismo lugar, como una marca de familia: *cOtev*, *lOmed*, *Oved*."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Verbo",
+    "Infinitivo",
+    "m. sing.",
+    "f. sing.",
+    "m. pl.",
+    "f. pl."
+   ],
+   "rows": [
+    [
+     "caminar, ir",
+     "לָלֶכֶת *laléjet*",
+     "הוֹלֵךְ *holej*",
+     "הוֹלֶכֶת *holéjet*",
+     "הוֹלְכִים *holjim*",
+     "הוֹלְכוֹת *holjot*"
+    ],
+    [
+     "escribir",
+     "לִכְתֹּב *lijtov*",
+     "כּוֹתֵב *cotev*",
+     "כּוֹתֶבֶת *cotévet*",
+     "כּוֹתְבִים *cotvim*",
+     "כּוֹתְבוֹת *cotvot*"
+    ],
+    [
+     "estudiar",
+     "לִלְמֹד *lilmod*",
+     "לוֹמֵד *lomed*",
+     "לוֹמֶדֶת *lomédet*",
+     "לוֹמְדִים *lomdim*",
+     "לוֹמְדוֹת *lomdot*"
+    ],
+    [
+     "trabajar",
+     "לַעֲבֹד *laavod*",
+     "עוֹבֵד *oved*",
+     "עוֹבֶדֶת *ovédet*",
+     "עוֹבְדִים *ovdim*",
+     "עוֹבְדוֹת *ovdot*"
+    ],
+    [
+     "decir",
+     "לוֹמַר *lomar*",
+     "אוֹמֵר *omer*",
+     "אוֹמֶרֶת *oméret*",
+     "אוֹמְרִים *omrim*",
+     "אוֹמְרוֹת *omrot*"
+    ],
+    [
+     "comer",
+     "לֶאֱכֹל *leejol*",
+     "אוֹכֵל *ojel*",
+     "אוֹכֶלֶת *ojélet*",
+     "אוֹכְלִים *ojlim*",
+     "אוֹכְלוֹת *ojlot*"
+    ],
+    [
+     "leer",
+     "לִקְרֹא *licró*",
+     "קוֹרֵא *coré*",
+     "קוֹרֵאת *coret*",
+     "קוֹרְאִים *cor'im*",
+     "קוֹרְאוֹת *cor'ot*"
+    ],
+    [
+     "amar, gustar",
+     "לֶאֱהֹב *leehov*",
+     "אוֹהֵב *ohev*",
+     "אוֹהֶבֶת *ohévet*",
+     "אוֹהֲבִים *ohavim*",
+     "אוֹהֲבוֹת *ohavot*"
+    ],
+    [
+     "escuchar",
+     "לִשְׁמֹעַ *lishmóa*",
+     "שׁוֹמֵעַ *shoméa*",
+     "שׁוֹמַעַת *shomáat*",
+     "שׁוֹמְעִים *shom'im*",
+     "שׁוֹמְעוֹת *shom'ot*"
+    ],
+    [
+     "saber",
+     "לָדַעַת *ladáat*",
+     "יוֹדֵעַ *iodéa*",
+     "יוֹדַעַת *iodáat*",
+     "יוֹדְעִים *iod'im*",
+     "יוֹדְעוֹת *iod'ot*"
+    ]
+   ],
+   "caption": "Segundo grupo en presente [^libro:p. 67-68]."
+  },
+  {
+   "type": "widget",
+   "widget": "conjugador",
+   "title": "Conjugador: segundo grupo",
+   "props": {
+    "verbs": [
+     {
+      "es": "caminar, ir",
+      "inf": "לָלֶכֶת",
+      "infT": "laléjet",
+      "f": [
+       [
+        "הוֹלֵךְ",
+        "holej"
+       ],
+       [
+        "הוֹלֶכֶת",
+        "holéjet"
+       ],
+       [
+        "הוֹלְכִים",
+        "holjim"
+       ],
+       [
+        "הוֹלְכוֹת",
+        "holjot"
+       ]
+      ]
+     },
+     {
+      "es": "escribir",
+      "inf": "לִכְתֹּב",
+      "infT": "lijtov",
+      "f": [
+       [
+        "כּוֹתֵב",
+        "cotev"
+       ],
+       [
+        "כּוֹתֶבֶת",
+        "cotévet"
+       ],
+       [
+        "כּוֹתְבִים",
+        "cotvim"
+       ],
+       [
+        "כּוֹתְבוֹת",
+        "cotvot"
+       ]
+      ]
+     },
+     {
+      "es": "estudiar",
+      "inf": "לִלְמֹד",
+      "infT": "lilmod",
+      "f": [
+       [
+        "לוֹמֵד",
+        "lomed"
+       ],
+       [
+        "לוֹמֶדֶת",
+        "lomédet"
+       ],
+       [
+        "לוֹמְדִים",
+        "lomdim"
+       ],
+       [
+        "לוֹמְדוֹת",
+        "lomdot"
+       ]
+      ]
+     },
+     {
+      "es": "trabajar",
+      "inf": "לַעֲבֹד",
+      "infT": "laavod",
+      "f": [
+       [
+        "עוֹבֵד",
+        "oved"
+       ],
+       [
+        "עוֹבֶדֶת",
+        "ovédet"
+       ],
+       [
+        "עוֹבְדִים",
+        "ovdim"
+       ],
+       [
+        "עוֹבְדוֹת",
+        "ovdot"
+       ]
+      ]
+     },
+     {
+      "es": "decir",
+      "inf": "לוֹמַר",
+      "infT": "lomar",
+      "f": [
+       [
+        "אוֹמֵר",
+        "omer"
+       ],
+       [
+        "אוֹמֶרֶת",
+        "oméret"
+       ],
+       [
+        "אוֹמְרִים",
+        "omrim"
+       ],
+       [
+        "אוֹמְרוֹת",
+        "omrot"
+       ]
+      ]
+     },
+     {
+      "es": "comer",
+      "inf": "לֶאֱכֹל",
+      "infT": "leejol",
+      "f": [
+       [
+        "אוֹכֵל",
+        "ojel"
+       ],
+       [
+        "אוֹכֶלֶת",
+        "ojélet"
+       ],
+       [
+        "אוֹכְלִים",
+        "ojlim"
+       ],
+       [
+        "אוֹכְלוֹת",
+        "ojlot"
+       ]
+      ]
+     },
+     {
+      "es": "leer",
+      "inf": "לִקְרֹא",
+      "infT": "licró",
+      "f": [
+       [
+        "קוֹרֵא",
+        "coré"
+       ],
+       [
+        "קוֹרֵאת",
+        "coret"
+       ],
+       [
+        "קוֹרְאִים",
+        "cor'im"
+       ],
+       [
+        "קוֹרְאוֹת",
+        "cor'ot"
+       ]
+      ]
+     },
+     {
+      "es": "amar, gustar",
+      "inf": "לֶאֱהֹב",
+      "infT": "leehov",
+      "f": [
+       [
+        "אוֹהֵב",
+        "ohev"
+       ],
+       [
+        "אוֹהֶבֶת",
+        "ohévet"
+       ],
+       [
+        "אוֹהֲבִים",
+        "ohavim"
+       ],
+       [
+        "אוֹהֲבוֹת",
+        "ohavot"
+       ]
+      ]
+     },
+     {
+      "es": "escuchar",
+      "inf": "לִשְׁמֹעַ",
+      "infT": "lishmóa",
+      "f": [
+       [
+        "שׁוֹמֵעַ",
+        "shoméa"
+       ],
+       [
+        "שׁוֹמַעַת",
+        "shomáat"
+       ],
+       [
+        "שׁוֹמְעִים",
+        "shom'im"
+       ],
+       [
+        "שׁוֹמְעוֹת",
+        "shom'ot"
+       ]
+      ]
+     },
+     {
+      "es": "saber",
+      "inf": "לָדַעַת",
+      "infT": "ladáat",
+      "f": [
+       [
+        "יוֹדֵעַ",
+        "iodéa"
+       ],
+       [
+        "יוֹדַעַת",
+        "iodáat"
+       ],
+       [
+        "יוֹדְעִים",
+        "iod'im"
+       ],
+       [
+        "יוֹדְעוֹת",
+        "iod'ot"
+       ]
+      ]
+     }
+    ]
+   },
+   "caption": "Compará la columna masculina y la femenina: casi siempre el femenino singular termina en *-et*."
+  },
+  {
+   "type": "callout",
+   "kind": "key",
+   "title": "Una raíz, muchas palabras",
+   "text": "*Lomed* (estudia), *talmid* (alumno) y *Talmud* salen de la misma raíz ל־מ־ד [^libro:p. 67]. *Mijtav* (carta) sale de כ־ת־ב, como *lijtov* (escribir) [^libro:p. 70]."
+  },
+  {
+   "type": "callout",
+   "kind": "pattern",
+   "title": "Infinitivos con *lee-* y *laa-*",
+   "text": "Si la raíz empieza con **א**, el infinitivo empieza con *lee-*: *leejol*, *leehov*. Si empieza con **ע**, con *laa-*: *laavod* [^libro:p. 68]. *Lomar* (decir) es una excepción [^libro:p. 67].",
+   "glance": "Raíz con א → *lee-*; con ע → *laa-*."
+  },
+  {
+   "type": "heading",
+   "text": "El relativo she-"
+  },
+  {
+   "type": "text",
+   "simple": "**שֶׁ־** *she-* = que, pegado a la palabra siguiente: *Aní iodáat sheajshav bóker* = Sé que ahora es la mañana · *Hu haish sheoved babanc* = Es el hombre que trabaja en el banco [^libro:p. 72].",
+   "detailed": "**שֶׁ־** *she-* = que, pegado a la palabra siguiente, como todas las partículas de una letra:\n\n- *Aní iodáat sheajshav bóker* = Sé que ahora es la mañana.\n- *Hu haish sheoved babanc* = Es el hombre que trabaja en el banco.\n- *Iesh anashim shesharim babáit* = Hay gente que canta en la casa.\n\nCon **מִי** forma *mi she-* = quien, el que: *Mi shegar beEilat holej laiam* = Quien vive en Eilat va al mar; *Mi sheoved beérev shabat ojel beshabat* = El que trabaja en la víspera del sábado come en sábado (expresión tradicional) [^libro:p. 72-73]."
+  },
+  {
+   "type": "callout",
+   "kind": "tip",
+   "title": "La *-a* de dirección",
+   "text": "Una **ה** al final puede indicar hacia dónde, como *le-*: *Aní holej habáita* = Voy a casa [^libro:p. 70]."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Hebreo",
+    "Español"
+   ],
+   "rows": [
+    [
+     "אוּלַי *ulay*",
+     "quizá"
+    ],
+    [
+     "הַבַּיְתָה *habáita*",
+     "a casa"
+    ],
+    [
+     "עִיר / עָרִים *ir / arim*",
+     "ciudad / ciudades"
+    ],
+    [
+     "הַיּוֹם *haiom*",
+     "hoy"
+    ],
+    [
+     "מִכְתָּב *mijtav*",
+     "carta"
+    ],
+    [
+     "שָׂפָה *safá*",
+     "idioma"
+    ],
+    [
+     "עִבְרִית *ivrit*",
+     "hebreo"
+    ],
+    [
+     "סְפָרַדִּית *sefaradit*",
+     "español"
+    ]
+   ],
+   "caption": "Pequeño diccionario [^libro:p. 69-70]."
+  }
+ ],
+ "examples": [
+  {
+   "title": "Conjugar",
+   "difficulty": "basic",
+   "problem": "Traducí: *Ella escribe una carta.*",
+   "steps": [
+    {
+     "text": "*Ella* = *hi*; femenino singular de *cotev* → *cotévet*."
+    },
+    {
+     "text": "\"una carta\" = *mijtav* (no hay artículo indefinido)."
+    }
+   ],
+   "answer": "*Hi cotévet mijtav.*"
+  },
+  {
+   "title": "Infinitivo con ע",
+   "difficulty": "standard",
+   "problem": "¿Cómo es el infinitivo de la raíz ע־ב־ד (trabajar) y por qué?",
+   "steps": [
+    {
+     "text": "La raíz empieza con **ע**.",
+     "uses": [
+      "verbos-2"
+     ]
+    },
+    {
+     "text": "Con ע inicial, el infinitivo empieza con *laa-*: *laavod*."
+    }
+   ],
+   "answer": "*laavod* (לַעֲבֹד)"
+  },
+  {
+   "title": "Unir con she-",
+   "difficulty": "exam",
+   "problem": "Traducí: *Él es el alumno que estudia hebreo y que ama leer.*",
+   "steps": [
+    {
+     "text": "\"Él es el alumno\" = *Hu hatalmid*."
+    },
+    {
+     "text": "\"que estudia hebreo\" = *shelomed ivrit*.",
+     "why": "*She-* se pega al verbo."
+    },
+    {
+     "text": "\"y que ama leer\" = *veohev licró*… pero hace falta repetir *she-*: *vesheohev licró*.",
+     "why": "Infinitivo después de *ohev*, como en español."
+    }
+   ],
+   "answer": "*Hu hatalmid shelomed ivrit vesheohev licró.*"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "Femenino singular de *cotev*:",
+   "options": [
+    "cotévet",
+    "cotvá",
+    "cotvot",
+    "cotvim"
+   ],
+   "answer": 0,
+   "why": "El femenino singular del segundo grupo suele terminar en *-et*.",
+   "wrong": [
+    null,
+    "Este grupo hace el femenino en *-et*, no en *-á*.",
+    "*Cotvot* es femenino plural.",
+    "*Cotvim* es masculino plural."
+   ],
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "q": "Infinitivo de *ojel* (come):",
+   "options": [
+    "leejol",
+    "laajol",
+    "lijol",
+    "lojel"
+   ],
+   "answer": 0,
+   "why": "Raíz con **א** → *lee-*.",
+   "wrong": [
+    null,
+    "*Laa-* es para raíces con ע.",
+    "Falta el prefijo *lee-*.",
+    "Mezcla el presente con el infinitivo."
+   ],
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "q": "*Mi shegar beEilat holej laiam* significa…",
+   "options": [
+    "Quien vive en Eilat va al mar.",
+    "¿Quién vive en Eilat y va al mar?",
+    "Él vive en Eilat cerca del mar.",
+    "Vivo en Eilat y voy al mar."
+   ],
+   "answer": 0,
+   "why": "*Mi she-* = quien, el que.",
+   "wrong": [
+    null,
+    "No es una pregunta: *mi she-* es relativo.",
+    "No dice *cerca*.",
+    "No hay *aní*."
+   ],
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "q": "*Habáita* significa \"a casa\".",
+   "answer": true,
+   "why": "La *-a* final indica dirección.",
+   "difficulty": "easy"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "הוֹלֵךְ · הוֹלֶכֶת",
+   "back": "va, camina (m. · f.)"
+  },
+  {
+   "front": "לוֹמֵד",
+   "back": "estudia; misma raíz que *talmid*"
+  },
+  {
+   "front": "שֶׁ־",
+   "back": "que (relativo)"
+  },
+  {
+   "front": "מִי שֶׁ־",
+   "back": "quien, el que"
+  },
+  {
+   "front": "אוּלַי",
+   "back": "quizá"
+  }
+ ],
+ "keyPoints": [
+  "Segundo grupo: O tras la primera letra (*cotev*); femenino en *-et*.",
+  "Raíz con א → *lee-*; con ע → *laa-*.",
+  "*She-* = que; *mi she-* = quien.",
+  "*-a* final indica dirección: *habáita*."
+ ]
+}

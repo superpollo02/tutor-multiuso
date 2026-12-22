@@ -1,0 +1,218 @@
+{
+ "id": "hay",
+ "title": "Hay · No hay",
+ "minutes": 15,
+ "uses": [
+  "donde"
+ ],
+ "summary": "*Iesh* (hay) y *ein* (no hay): dos palabras que no cambian nunca.",
+ "goals": [
+  "Decir qué hay y qué no hay en un lugar",
+  "Combinar *iesh / ein* con *be- / ba-*"
+ ],
+ "blocks": [
+  {
+   "type": "text",
+   "simple": "**יֵשׁ** *iesh* = hay · **אֵין** *ein* = no hay. Se usan en presente y **no cambian** con el género ni el número [^libro:p. 47].",
+   "eli5": "*Iesh* es un pulgar arriba (¡hay!) y *ein* un pulgar abajo (no hay). Sirven para todo, sin cambiar nunca."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Hebreo",
+    "Español"
+   ],
+   "rows": [
+    [
+     "יֵשׁ גְּלִידָה בַּבַּיִת *Iesh glida babáit.*",
+     "Hay helado en la casa."
+    ],
+    [
+     "יֵשׁ אֲנָשִׁים בָּאוֹטוֹבּוּס *Iesh anashim baotobús.*",
+     "Hay gente en el autobús."
+    ],
+    [
+     "אֵין טֶלֶוִיזְיָה בַּבַּיִת *Ein televizia babáit.*",
+     "No hay televisión en la casa."
+    ],
+    [
+     "אֵין יְלָדִים בָּאוֹטוֹבּוּס *Ein ieladim baotobús.*",
+     "No hay niños en el autobús."
+    ]
+   ],
+   "caption": "Afirmativo y negativo [^libro:p. 47]."
+  },
+  {
+   "type": "callout",
+   "kind": "tip",
+   "title": "*Babáit* = en casa",
+   "text": "*Babáit* también quiere decir \"en casa\", la casa donde vivimos [^libro:p. 47]."
+  },
+  {
+   "type": "text",
+   "simple": "Para preguntar qué más hay: **מָה עוֹד יֵשׁ?** *Ma od iesh?* · *Iesh harbé sfarim babáit* = Hay muchos libros en la casa [^libro:p. 47].",
+   "detailed": "Para preguntar, se usa la misma frase con signo de pregunta (*Iesh léjem babáit?* = ¿Hay pan en casa?) o con *ma*: **מָה עוֹד יֵשׁ?** *Ma od iesh babáit?* = ¿Qué más hay en la casa? Para contrastar se usa **אֲבָל** *aval* (pero): *Ein léjem babáit, aval iesh léjem basupermarket* = No hay pan en casa, pero hay en el supermercado [^libro:p. 47-48]."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Hebreo",
+    "Español"
+   ],
+   "rows": [
+    [
+     "הַרְבֵּה *harbé*",
+     "mucho"
+    ],
+    [
+     "אֲבָל *aval*",
+     "pero"
+    ],
+    [
+     "סֻכָּר *sucar*",
+     "azúcar"
+    ],
+    [
+     "חָלָב *jalav*",
+     "leche"
+    ],
+    [
+     "לֶחֶם *léjem*",
+     "pan"
+    ],
+    [
+     "עוֹד *od*",
+     "más, todavía"
+    ]
+   ],
+   "caption": "Pequeño diccionario [^libro:p. 44-45]."
+  }
+ ],
+ "examples": [
+  {
+   "title": "Afirmar",
+   "difficulty": "basic",
+   "problem": "Traducí: *Hay azúcar en el café.*",
+   "steps": [
+    {
+     "text": "\"Hay\" = **יֵשׁ** *iesh*."
+    },
+    {
+     "text": "\"en el café\" = *ba* + *café* = *bacafé*.",
+     "uses": [
+      "donde"
+     ]
+    }
+   ],
+   "answer": "*Iesh sucar bacafé.*"
+  },
+  {
+   "title": "Negar y contrastar",
+   "difficulty": "standard",
+   "problem": "Traducí: *No hay pan en casa, pero hay pan en el supermercado.*",
+   "steps": [
+    {
+     "text": "\"No hay\" = **אֵין** *ein*."
+    },
+    {
+     "text": "\"en casa\" = *babáit*."
+    },
+    {
+     "text": "\"pero\" = *aval*; \"en el supermercado\" = *basupermarket*."
+    }
+   ],
+   "answer": "*Ein léjem babáit, aval iesh léjem basupermarket.*"
+  },
+  {
+   "title": "Contar tu casa",
+   "difficulty": "exam",
+   "problem": "Traducí: *En la casa hay muchos libros, pero no hay teléfono y no hay televisión.*",
+   "steps": [
+    {
+     "text": "Empezá por el lugar: *Babáit*."
+    },
+    {
+     "text": "\"hay muchos libros\" = *iesh harbé sfarim*.",
+     "why": "*Harbé* va delante del sustantivo."
+    },
+    {
+     "text": "\"pero no hay teléfono\" = *aval ein telefón*."
+    },
+    {
+     "text": "\"y no hay televisión\" = *veein televizia* (ו pegada)."
+    }
+   ],
+   "answer": "*Babáit iesh harbé sfarim, aval ein telefón veein televizia.*"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "*Ein glida bacafeteria* significa…",
+   "options": [
+    "No hay helado en la cafetería.",
+    "Hay helado en la cafetería.",
+    "¿Hay helado en la cafetería?",
+    "El helado es de la cafetería."
+   ],
+   "answer": 0,
+   "why": "*Ein* = no hay.",
+   "wrong": [
+    null,
+    "*Hay* sería *iesh*.",
+    "La frase no tiene signo de pregunta.",
+    "*De* sería *shel* o *mi-*."
+   ],
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "q": "*Iesh* cambia a *ieshá* con sustantivos femeninos.",
+   "answer": false,
+   "why": "*Iesh* y *ein* no cambian nunca.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "q": "¿Cómo se dice *¿Qué más hay?*",
+   "options": [
+    "Ma od iesh?",
+    "Mi od iesh?",
+    "Eifo iesh?",
+    "Ma ein?"
+   ],
+   "answer": 0,
+   "why": "*Ma* = qué; *od* = más.",
+   "wrong": [
+    null,
+    "*Mi* significa *quién*.",
+    "*Eifo* significa *dónde*.",
+    "*Ein* es *no hay*."
+   ],
+   "difficulty": "easy"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "יֵשׁ",
+   "back": "hay"
+  },
+  {
+   "front": "אֵין",
+   "back": "no hay"
+  },
+  {
+   "front": "מָה עוֹד יֵשׁ?",
+   "back": "¿qué más hay?"
+  },
+  {
+   "front": "אֲבָל",
+   "back": "pero"
+  }
+ ],
+ "keyPoints": [
+  "*Iesh* = hay; *ein* = no hay; no cambian.",
+  "Se combinan con *be-/ba-* para decir dónde.",
+  "*Aval* = pero; *harbé* = mucho."
+ ]
+}

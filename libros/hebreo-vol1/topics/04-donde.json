@@ -1,0 +1,240 @@
+{
+ "id": "donde",
+ "title": "¿De dónde? ¿Dónde?",
+ "minutes": 20,
+ "uses": [
+  "sustantivos"
+ ],
+ "summary": "*Meáin?* (¿de dónde?) con *mi-/me-*, y *Eifo?* (¿dónde?) con *be-/ba-*.",
+ "goals": [
+  "Preguntar y decir de dónde es alguien",
+  "Elegir entre *mi-* y *me-*",
+  "Decir dónde está algo con *be-* o *ba-*"
+ ],
+ "blocks": [
+  {
+   "type": "text",
+   "simple": "**מֵאַיִן?** *Meáin?* = ¿De dónde? Se responde con **מִ־** *mi-* pegado al lugar: *Aní miLondon* = Soy de Londres [^libro:p. 41].",
+   "eli5": "*Mi-* es como una flechita que sale de un lugar: *miParis* = viene de París."
+  },
+  {
+   "type": "callout",
+   "kind": "pattern",
+   "title": "¿*Mi-* o *me-*?",
+   "text": "Se usa **מִ־** *mi-* delante de casi todas las letras, pero **מֵ־** *me-* delante de 5: **א ה ח ע ר**. Ejemplos: *miLondon*, pero *meAmérica*, *meHungaria*, *meJadera*, *meRusia* [^libro:p. 42].",
+   "glance": "*mi-* en general; *me-* delante de א ה ח ע ר."
+  },
+  {
+   "type": "heading",
+   "text": "¿Dónde? En…"
+  },
+  {
+   "type": "text",
+   "simple": "**אֵיפֹה?** *Eifo?* = ¿Dónde? Se responde con **בְּ־** *be-* (en): *Aní beLondon* = Estoy en Londres [^libro:p. 45].",
+   "detailed": "**אֵיפֹה?** *Eifo?* = ¿Dónde? Se responde con **בְּ־** *be-* (en), pegado: *Aní beLondon* = Estoy en Londres. Cuando *be-* se junta con el artículo *ha-*, los dos se contraen en una sola letra: **בַּ־** *ba-*. Así, *be* + *habáit* = **בַּבַּיִת** *babáit* (en la casa) [^libro:p. 44].\n\nLos nombres propios no llevan artículo, así que dicen *be-*: *beTel-Aviv*, *beItalia*. Excepción: la Galilea y el Néguev sí llevan artículo, así que se dice *baGalil*, *baNégev* [^libro:p. 44, 49]."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Preposición",
+    "Sin artículo",
+    "Con artículo"
+   ],
+   "rows": [
+    [
+     "en",
+     "בְּ *be-*: *beTel-Aviv*",
+     "בַּ *ba-*: *babáit*, *baotobús*"
+    ]
+   ],
+   "caption": "La contracción *be* + *ha* = *ba* [^libro:p. 44]."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Hebreo",
+    "Español"
+   ],
+   "rows": [
+    [
+     "בַּיִת / בָּתִּים *báit / batim*",
+     "casa / casas"
+    ],
+    [
+     "אוֹטוֹבּוּס *otobús*",
+     "autobús"
+    ],
+    [
+     "טִיּוּל *tiul*",
+     "paseo, excursión"
+    ],
+    [
+     "עַכְשָׁיו *ajshav*",
+     "ahora"
+    ],
+    [
+     "עִם *im*",
+     "con"
+    ],
+    [
+     "אוּנִיבֶרְסִיטָה *universita*",
+     "universidad"
+    ]
+   ],
+   "caption": "Pequeño diccionario [^libro:p. 44-45]."
+  },
+  {
+   "type": "callout",
+   "kind": "note",
+   "title": "Siempre pegadas",
+   "text": "Las preposiciones de una letra (*mi-*, *be-*) se escriben pegadas al nombre que sigue [^libro:p. 42]."
+  }
+ ],
+ "examples": [
+  {
+   "title": "¿Mi- o me-?",
+   "difficulty": "basic",
+   "problem": "Completá: *Hen ___Ostralia* (Ellas son de Australia).",
+   "steps": [
+    {
+     "text": "*Ostralia* empieza con **א**.",
+     "why": "En hebreo: אוֹסְטְרַלְיָה."
+    },
+    {
+     "text": "Delante de א se usa **מֵ־** *me-*.",
+     "uses": [
+      "donde"
+     ]
+    }
+   ],
+   "answer": "*Hen meOstralia.*"
+  },
+  {
+   "title": "Be- o ba-",
+   "difficulty": "standard",
+   "problem": "Traducí: *Ellos están en la casa con amigos.*",
+   "steps": [
+    {
+     "text": "\"Ellos\" = *hem*; sin verbo *estar*."
+    },
+    {
+     "text": "\"en la casa\" = *be* + *ha* + *báit* → contracción **בַּבַּיִת** *babáit*.",
+     "why": "*Be* + artículo se funde en *ba-*."
+    },
+    {
+     "text": "\"con amigos\" = *im javerim*."
+    }
+   ],
+   "answer": "הֵם בַּבַּיִת עִם חֲבֵרִים · *Hem babáit im javerim.*"
+  },
+  {
+   "title": "Diálogo completo",
+   "difficulty": "exam",
+   "problem": "Traducí: *—¿De dónde eres tú (f.)? —Yo soy de Tel-Aviv, pero ahora estoy en Haifa.*",
+   "steps": [
+    {
+     "text": "\"¿De dónde eres tú (f.)?\" = *Meáin at?*"
+    },
+    {
+     "text": "\"de Tel-Aviv\": ת no está entre א ה ח ע ר → *miTel-Aviv*."
+    },
+    {
+     "text": "\"pero\" = *aval*; \"ahora\" = *ajshav*."
+    },
+    {
+     "text": "\"en Haifa\" (nombre propio, sin artículo) = *beJeifa*."
+    }
+   ],
+   "answer": "*—Meáin at? —Aní miTel-Aviv, aval ajshav aní beJeifa.*"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "¿Cómo se dice *de Rusia*?",
+   "options": [
+    "meRusia",
+    "miRusia",
+    "beRusia",
+    "baRusia"
+   ],
+   "answer": 0,
+   "why": "Rusia empieza con ר, una de las 5 letras que piden *me-*.",
+   "wrong": [
+    null,
+    "Delante de ר va *me-*, no *mi-*.",
+    "*Be-* significa *en*.",
+    "*Ba-* es *en el/la*."
+   ],
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "q": "*Babáit* significa…",
+   "options": [
+    "en la casa",
+    "de la casa",
+    "a la casa",
+    "la casa"
+   ],
+   "answer": 0,
+   "why": "*be* + *ha* + *báit* = *babáit*.",
+   "wrong": [
+    null,
+    "*De* sería *mi-/me-*.",
+    "*A* se ve en el capítulo de verbos (*la-*).",
+    "*La casa* es *habáit*."
+   ],
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "q": "Se dice *baTel-Aviv*.",
+   "answer": false,
+   "why": "Los nombres propios no llevan artículo: *beTel-Aviv*.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "q": "¿Qué pregunta se responde con *Aní miParis*?",
+   "options": [
+    "Meáin atá?",
+    "Eifo atá?",
+    "Mi atá?",
+    "Matay?"
+   ],
+   "answer": 0,
+   "why": "*Mi-* responde a *¿de dónde?* (*meáin*).",
+   "wrong": [
+    null,
+    "*Eifo* pregunta dónde estás; se responde con *be-*.",
+    "*Mi atá* pregunta quién sos.",
+    "*Matay* pregunta cuándo."
+   ],
+   "difficulty": "easy"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "מֵאַיִן?",
+   "back": "¿de dónde?"
+  },
+  {
+   "front": "אֵיפֹה?",
+   "back": "¿dónde?"
+  },
+  {
+   "front": "מִ־ / מֵ־",
+   "back": "de; *me-* delante de א ה ח ע ר"
+  },
+  {
+   "front": "בְּ־ / בַּ־",
+   "back": "en / en el, en la"
+  }
+ ],
+ "keyPoints": [
+  "*Meáin?* → *mi-* / *me-* (delante de א ה ח ע ר).",
+  "*Eifo?* → *be-*; con artículo, *ba-*.",
+  "Nombres propios sin artículo, salvo *haGalil* y *haNégev*."
+ ]
+}

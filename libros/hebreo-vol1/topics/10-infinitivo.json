@@ -1,0 +1,285 @@
+{
+ "id": "infinitivo",
+ "title": "El infinitivo, *¿cuál?* y los números",
+ "minutes": 25,
+ "uses": [
+  "verbos-3"
+ ],
+ "summary": "Cuándo va el infinitivo, *eize / eizo / eilu*, y los números del 0 al 12, que tienen género al revés.",
+ "goals": [
+  "Usar el infinitivo después de *querer, saber, gustar*",
+  "Elegir *eize, eizo* o *eilu*",
+  "Contar del 0 al 12 en masculino y femenino"
+ ],
+ "blocks": [
+  {
+   "type": "text",
+   "simple": "El **infinitivo** (*shem hapóal*) no cambia. Va después de verbos como *querer, poder, saber, ir, amar/gustar*: *Aní rotsé leejol ugá* = Quiero comer torta; *Hu ohev lishtot iáin* = Le gusta beber vino [^libro:p. 80].",
+   "detailed": "El **infinitivo** (*shem hapóal*, שֵׁם הַפֹּעַל) es invariable. Se usa después de verbos como *querer, poder, saber, ir, amar/gustar*, y nunca después de un pronombre, igual que en español. También aparece en pedidos: *Bevacashá lashir!* = ¡Por favor, cantar! [^libro:p. 80]\n\nCasi todos los infinitivos empiezan con **ל**: *lagur, lijtov, lirtsot*. Es una pista para reconocerlos.",
+   "eli5": "El infinitivo es el verbo \"en su caja\", sin abrir: no dice quién lo hace. Se usa cuando otro verbo ya dijo quién: *quiero* + *comer*."
+  },
+  {
+   "type": "heading",
+   "text": "¿Cuál?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "",
+    "Hebreo",
+    "Ejemplo"
+   ],
+   "rows": [
+    [
+     "m. sing.",
+     "אֵיזֶה *eize*",
+     "*Eize iáin atem shotim?* ¿Qué vino bebéis?"
+    ],
+    [
+     "f. sing.",
+     "אֵיזוֹ *eizo*",
+     "*Eizo safá at lomédet?* ¿Qué idioma estudias?"
+    ],
+    [
+     "plural",
+     "אֵילוּ *eilu*",
+     "*Eilu sfarim atá rotsé licnot?* ¿Qué libros querés comprar?"
+    ]
+   ],
+   "caption": "*Eize* también se usa a menudo con plurales [^libro:p. 81-82]."
+  },
+  {
+   "type": "callout",
+   "kind": "tip",
+   "title": "También son exclamaciones",
+   "text": "*Eize iofi!* = ¡Qué belleza! · *Eize mazal!* = ¡Qué suerte! · *Eizo ishá iafá!* = ¡Qué mujer linda! [^libro:p. 82]"
+  },
+  {
+   "type": "heading",
+   "text": "Los números"
+  },
+  {
+   "type": "widget",
+   "widget": "calc",
+   "title": "Contá del 0 al 12",
+   "props": {
+    "text": "Mové el número y compará la forma femenina con la masculina.",
+    "params": [
+     {
+      "name": "n",
+      "label": "número",
+      "min": 0,
+      "max": 12,
+      "step": 1,
+      "value": 3
+     }
+    ],
+    "outputs": [
+     {
+      "label": "femenino (para contar y para números de teléfono)",
+      "expr": "['אֶפֶס','אַחַת','שְׁתַּיִם','שָׁלוֹשׁ','אַרְבַּע','חָמֵשׁ','שֵׁשׁ','שֶׁבַע','שְׁמוֹנֶה','תֵּשַׁע','עֶשֶׂר','אַחַת־עֶשְׂרֵה','שְׁתֵּים־עֶשְׂרֵה'][n] + '  ·  ' + ['efes','ajat','shtáim','shalosh','arbá','jamesh','shesh','sheva','shmone','tesha','éser','ajat-esré','shteim-esré'][n]"
+     },
+     {
+      "label": "masculino",
+      "expr": "['אֶפֶס','אֶחָד','שְׁנַיִם','שְׁלוֹשָׁה','אַרְבָּעָה','חֲמִשָּׁה','שִׁשָּׁה','שִׁבְעָה','שְׁמוֹנָה','תִּשְׁעָה','עֲשָׂרָה','אַחַד־עָשָׂר','שְׁנֵים־עָשָׂר'][n] + '  ·  ' + ['efes','ejad','shnáim','shloshá','arbaá','jamishá','shishá','shivá','shmoná','tishá','asará','ajad-asar','shneim-asar'][n]"
+     }
+    ]
+   },
+   "caption": "Mirá del 3 al 10: la forma **masculina** es la que termina en *-á*, al revés que los sustantivos."
+  },
+  {
+   "type": "callout",
+   "kind": "key",
+   "title": "Género al revés",
+   "text": "Del 3 al 10, los números **masculinos** terminan en *-á* y parecen femeninos: *shloshá* (m.) / *shalosh* (f.). El cero no tiene género [^libro:p. 83]."
+  },
+  {
+   "type": "text",
+   "simple": "Para números \"neutros\" (teléfono, línea de autobús, número de casa) se usa la forma **femenina**, que es más corta [^libro:p. 83].",
+   "detailed": "Para números \"neutros\" (teléfono, línea de autobús, número de casa) se usa la forma **femenina**, que es más corta [^libro:p. 83].\n\nAl contar cosas: el **1 va después** del sustantivo (*iéled ejad*, *ialdá ajat*); todos los demás van **antes**. El 2 se acorta delante del sustantivo: **שְׁנֵי** *shnei* (m.) y **שְׁתֵּי** *shtei* (f.): *shtei glidot* = dos helados [^libro:p. 85]. Para preguntar *cuántos*: **כַּמָּה?** *Cama?* [^libro:p. 84]"
+  },
+  {
+   "type": "callout",
+   "kind": "mistake",
+   "title": "El uno va detrás",
+   "text": "Se dice *séfer ejad* (un libro), no *ejad séfer*. Solo el 1 va después del sustantivo [^libro:p. 85]."
+  }
+ ],
+ "examples": [
+  {
+   "title": "Infinitivo",
+   "difficulty": "basic",
+   "problem": "Traducí: *Yo (f.) quiero estudiar hebreo.*",
+   "steps": [
+    {
+     "text": "*Aní rotsá* (femenino)."
+    },
+    {
+     "text": "Después de *querer*: infinitivo *lilmod*.",
+     "uses": [
+      "verbos-2"
+     ]
+    },
+    {
+     "text": "*ivrit*."
+    }
+   ],
+   "answer": "*Aní rotsá lilmod ivrit.*"
+  },
+  {
+   "title": "¿Cuál?",
+   "difficulty": "standard",
+   "problem": "Traducí: *¿Qué restaurantes buenos hay en la ciudad?*",
+   "steps": [
+    {
+     "text": "Plural → *eilu* (o *eize*, también usual)."
+    },
+    {
+     "text": "*misadot tovot*: *misadá* es femenino, el adjetivo en *-ot*.",
+     "uses": [
+      "adjetivos"
+     ]
+    },
+    {
+     "text": "\"hay en la ciudad\" = *iesh bair*.",
+     "uses": [
+      "hay"
+     ]
+    }
+   ],
+   "answer": "*Eilu (eize) misadot tovot iesh bair?*"
+  },
+  {
+   "title": "Contar cosas",
+   "difficulty": "exam",
+   "problem": "Traducí: *Hay dos niños y tres niñas en la casa.*",
+   "steps": [
+    {
+     "text": "*niño* es masculino → 2 se acorta: *shnei ieladim*."
+    },
+    {
+     "text": "*niña* es femenino → 3 femenino, el corto: *shalosh ieladot*.",
+     "why": "Las niñas son femeninas, así que va la forma sin *-á*."
+    },
+    {
+     "text": "*Iesh … babáit*."
+    }
+   ],
+   "answer": "*Iesh shnei ieladim veshalosh ieladot babáit.*"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "¿Qué va en *Hu ohev ___ iáin* (le gusta beber vino)?",
+   "options": [
+    "lishtot",
+    "shoté",
+    "shotá",
+    "shotim"
+   ],
+   "answer": 0,
+   "why": "Después de *ohev* va el infinitivo.",
+   "wrong": [
+    null,
+    "Es presente; tras *ohev* hace falta infinitivo.",
+    "Es femenino presente.",
+    "Es plural presente."
+   ],
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "q": "*Eizo* se usa con…",
+   "options": [
+    "sustantivos femeninos singulares",
+    "sustantivos masculinos singulares",
+    "solo plurales",
+    "verbos"
+   ],
+   "answer": 0,
+   "why": "*Eize* m., *eizo* f., *eilu* plural.",
+   "wrong": [
+    null,
+    "Para masculino se usa *eize*.",
+    "Para plural, *eilu* (o *eize*).",
+    "Acompaña sustantivos."
+   ],
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "q": "¿Cuál es el 3 **masculino**?",
+   "options": [
+    "shloshá",
+    "shalosh",
+    "shlosh",
+    "shalosha-im"
+   ],
+   "answer": 0,
+   "why": "Del 3 al 10 el masculino termina en *-á*.",
+   "wrong": [
+    null,
+    "*Shalosh* es el femenino.",
+    "No existe así.",
+    "No existe."
+   ],
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "q": "¿Cómo se dice *un libro*?",
+   "options": [
+    "séfer ejad",
+    "ejad séfer",
+    "séfer ajat",
+    "ajat séfer"
+   ],
+   "answer": 0,
+   "why": "El 1 va después y concuerda: *séfer* es masculino.",
+   "wrong": [
+    null,
+    "El 1 va **después** del sustantivo.",
+    "*Ajat* es femenino; *séfer* es masculino.",
+    "Orden y género incorrectos."
+   ],
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "q": "Los números de teléfono se dicen en femenino.",
+   "answer": true,
+   "why": "Es la forma más corta y la que se usa para números neutros.",
+   "difficulty": "easy"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "שֵׁם הַפֹּעַל",
+   "back": "infinitivo"
+  },
+  {
+   "front": "אֵיזֶה · אֵיזוֹ · אֵילוּ",
+   "back": "¿cuál? m. · f. · pl."
+  },
+  {
+   "front": "כַּמָּה?",
+   "back": "¿cuántos?"
+  },
+  {
+   "front": "3 m. / 3 f.",
+   "back": "*shloshá* / *shalosh*"
+  },
+  {
+   "front": "שְׁנֵי · שְׁתֵּי",
+   "back": "dos (delante de sustantivo, m. · f.)"
+  }
+ ],
+ "keyPoints": [
+  "Infinitivo invariable, casi siempre con ל inicial.",
+  "*Eize / eizo / eilu* = cuál.",
+  "Del 3 al 10, el masculino termina en *-á*.",
+  "El 1 va detrás del sustantivo; el 2 se acorta: *shnei / shtei*.",
+  "Teléfonos y números neutros: forma femenina."
+ ]
+}

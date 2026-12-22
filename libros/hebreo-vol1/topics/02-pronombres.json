@@ -1,0 +1,265 @@
+{
+ "id": "pronombres",
+ "title": "Los pronombres",
+ "minutes": 15,
+ "uses": [
+  "alefbet"
+ ],
+ "summary": "Yo, tú, él… en hebreo, y la gran sorpresa: en presente no existe el verbo *ser* ni *estar*.",
+ "goals": [
+  "Decir los 10 pronombres personales",
+  "Distinguir *tú* masculino y femenino",
+  "Armar frases sin verbo ser/estar"
+ ],
+ "blocks": [
+  {
+   "type": "text",
+   "simple": "El hebreo tiene **10 pronombres personales**. Distingue masculino y femenino también en *tú*, *vosotros* y *ellos* [^libro:p. 29].",
+   "eli5": "En español, a una amiga y a un amigo les decís igual: \"tú\". En hebreo no: hay un \"tú\" para chicos y otro para chicas."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Español",
+    "Masculino",
+    "Femenino"
+   ],
+   "rows": [
+    [
+     "yo",
+     "אֲנִי *aní*",
+     "אֲנִי *aní*"
+    ],
+    [
+     "tú",
+     "אַתָּה *atá*",
+     "אַתְּ *at*"
+    ],
+    [
+     "él / ella",
+     "הוּא *hu*",
+     "הִיא *hi*"
+    ],
+    [
+     "nosotros/as",
+     "אֲנַחְנוּ *anajnu*",
+     "אֲנַחְנוּ *anajnu*"
+    ],
+    [
+     "vosotros/as",
+     "אַתֶּם *atem*",
+     "אַתֶּן *atén*"
+    ],
+    [
+     "ellos / ellas",
+     "הֵם *hem*",
+     "הֵן *hen*"
+    ]
+   ],
+   "caption": "Los pronombres personales [^libro:p. 29]."
+  },
+  {
+   "type": "callout",
+   "kind": "key",
+   "title": "Sin verbo ser ni estar",
+   "text": "En presente, el hebreo **no usa** el verbo *ser* ni *estar*: *Aní Dan* = yo (soy) Dan; *Hen sham* = ellas (están) allá [^libro:p. 30]."
+  },
+  {
+   "type": "text",
+   "simple": "Con eso ya podés armar diálogos: *—Mi atá? —Aní Dan.* (¿Quién sos? Soy Dan.) · *—Gam hen po? —Lo, hen sham.* (¿Ellas también están acá? No, están allá.) [^libro:p. 29-30]",
+   "detailed": "Con eso ya podés armar diálogos completos. La pregunta se marca solo con la entonación (y el signo ?):\n\n- *—Mi atá? —Aní Dan.* (¿Quién sos? Soy Dan.)\n- *—Mi hem? —Hem Dan veRuti.* (¿Quiénes son? Son Dan y Ruti.)\n- *—Gam hen po? —Lo, hen sham.* (¿Ellas también están acá? No, están allá.)\n- *—Mi at? At Ruti? —Lo, aní lo Ruti, aní Rajel.* (¿Quién sos? ¿Sos Ruti? No, no soy Ruti, soy Raquel.) [^libro:p. 29-30]\n\nFijate que la negación es simplemente **לֹא** *lo* delante de lo que se niega."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Hebreo",
+    "Español"
+   ],
+   "rows": [
+    [
+     "מִי *mi*",
+     "quién"
+    ],
+    [
+     "כֵּן *ken*",
+     "sí"
+    ],
+    [
+     "לֹא *lo*",
+     "no"
+    ],
+    [
+     "גַּם *gam*",
+     "también"
+    ],
+    [
+     "פֹּה *po*",
+     "acá"
+    ],
+    [
+     "שָׁם *sham*",
+     "allá"
+    ],
+    [
+     "וְ־ *ve-*",
+     "y"
+    ]
+   ],
+   "caption": "Pequeño diccionario [^libro:p. 31-32]."
+  },
+  {
+   "type": "callout",
+   "kind": "mistake",
+   "title": "*Atá* o *at*",
+   "text": "A una mujer se le dice **at** (אַתְּ), no *atá*. *Atá* es solo para un hombre."
+  }
+ ],
+ "examples": [
+  {
+   "title": "Presentarse",
+   "difficulty": "basic",
+   "problem": "Traducí: *Yo soy Dan.*",
+   "steps": [
+    {
+     "text": "\"Yo\" = **אֲנִי** *aní*."
+    },
+    {
+     "text": "\"Soy\" no se dice en presente.",
+     "why": "El hebreo omite *ser/estar* en presente.",
+     "uses": [
+      "pronombres"
+     ]
+    },
+    {
+     "text": "Agregá el nombre: *Dan*."
+    }
+   ],
+   "answer": "אֲנִי דָּן · *Aní Dan.*"
+  },
+  {
+   "title": "Elegir el género",
+   "difficulty": "standard",
+   "problem": "Traducí, hablándole a una mujer: *¿Tú eres Ruti?*",
+   "steps": [
+    {
+     "text": "\"Tú\" a una mujer = **אַתְּ** *at*.",
+     "why": "*Atá* sería para un hombre."
+    },
+    {
+     "text": "Sin verbo *ser*; la pregunta se marca con el signo ?."
+    }
+   ],
+   "answer": "אַתְּ רוּתִי? · *At Ruti?*"
+  },
+  {
+   "title": "Negar y corregir",
+   "difficulty": "exam",
+   "problem": "Traducí: *—¿Vosotros sois Dan y Uri? —No, nosotros somos Iosi y Gadi.*",
+   "steps": [
+    {
+     "text": "\"Vosotros\" (hombres) = **אַתֶּם** *atem*; \"y\" = **וְ** pegada: *veUri*."
+    },
+    {
+     "text": "\"No\" = **לֹא** *lo*."
+    },
+    {
+     "text": "\"Nosotros\" = **אֲנַחְנוּ** *anajnu*; de nuevo sin verbo."
+    }
+   ],
+   "answer": "—אַתֶּם דָּן וְאוּרִי? —לֹא, אֲנַחְנוּ יוֹסִי וְגָדִי. · *—Atem Dan veUri? —Lo, anajnu Iosi veGadi.*"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "¿Cómo le decís *tú* a una mujer?",
+   "options": [
+    "at",
+    "atá",
+    "atén",
+    "hi"
+   ],
+   "answer": 0,
+   "why": "**אַתְּ** *at* es *tú* femenino.",
+   "wrong": [
+    null,
+    "*Atá* es *tú* masculino.",
+    "*Atén* es *vosotras*.",
+    "*Hi* es *ella*."
+   ],
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "q": "*Hem* significa…",
+   "options": [
+    "ellos",
+    "ellas",
+    "nosotros",
+    "él"
+   ],
+   "answer": 0,
+   "why": "**הֵם** *hem* = ellos; **הֵן** *hen* = ellas.",
+   "wrong": [
+    null,
+    "*Ellas* es *hen*.",
+    "*Nosotros* es *anajnu*.",
+    "*Él* es *hu*."
+   ],
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "q": "*Aní Ruti* es una frase completa y correcta.",
+   "answer": true,
+   "why": "En presente no hace falta el verbo *ser*: *Aní Ruti* = Soy Ruti.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "q": "¿Qué significa *Lo, hen sham*?",
+   "options": [
+    "No, ellas están allá.",
+    "No, ellos están acá.",
+    "Sí, ellas están allá.",
+    "No, él está allá."
+   ],
+   "answer": 0,
+   "why": "*lo* = no; *hen* = ellas; *sham* = allá.",
+   "wrong": [
+    null,
+    "*Hen* es femenino y *sham* es allá, no acá.",
+    "*Lo* es no, no sí.",
+    "*Él* sería *hu*."
+   ],
+   "difficulty": "easy"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "אֲנִי · אַתָּה · אַתְּ",
+   "back": "yo · tú (m.) · tú (f.)"
+  },
+  {
+   "front": "הוּא · הִיא",
+   "back": "él · ella"
+  },
+  {
+   "front": "אֲנַחְנוּ",
+   "back": "nosotros / nosotras"
+  },
+  {
+   "front": "אַתֶּם · אַתֶּן",
+   "back": "vosotros · vosotras"
+  },
+  {
+   "front": "הֵם · הֵן",
+   "back": "ellos · ellas"
+  }
+ ],
+ "keyPoints": [
+  "10 pronombres; *tú*, *vosotros* y *ellos* distinguen género.",
+  "En presente no hay verbo *ser/estar*.",
+  "*Lo* niega; *ken* afirma; *gam* = también."
+ ]
+}

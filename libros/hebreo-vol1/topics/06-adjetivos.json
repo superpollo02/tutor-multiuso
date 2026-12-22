@@ -1,0 +1,290 @@
+{
+ "id": "adjetivos",
+ "title": "Los adjetivos",
+ "minutes": 25,
+ "uses": [
+  "sustantivos"
+ ],
+ "summary": "El adjetivo va después del sustantivo, concuerda en género y número, y a veces lleva su propio *ha-*.",
+ "goals": [
+  "Concordar un adjetivo en sus 4 formas",
+  "Distinguir *talmid tov* (un alumno bueno) de *hatalmid hatov* (el alumno bueno) y *hatalmid tov* (el alumno es bueno)"
+ ],
+ "blocks": [
+  {
+   "type": "text",
+   "simple": "El adjetivo **concuerda** con el sustantivo en género y número, igual que en español, y va **siempre después** de él: *talmid tov, talmidá tová, talmidim tovim, talmidot tovot* [^libro:p. 52].",
+   "eli5": "El adjetivo es como la sombra del sustantivo: lo sigue siempre por detrás y se viste igual (chico o chica, uno o muchos)."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Español",
+    "Hebreo (m. · f. · m. pl. · f. pl.)",
+    "Pronunciación"
+   ],
+   "rows": [
+    [
+     "bueno",
+     "טוֹב טוֹבָה טוֹבִים טוֹבוֹת",
+     "tov, tová, tovim, tovot"
+    ],
+    [
+     "lindo",
+     "יָפֶה יָפָה יָפִים יָפוֹת",
+     "iafé, iafá, iafim, iafot"
+    ],
+    [
+     "grande",
+     "גָּדוֹל גְּדוֹלָה גְּדוֹלִים גְּדוֹלוֹת",
+     "gadol, gdolá, gdolim, gdolot"
+    ],
+    [
+     "pequeño",
+     "קָטָן קְטַנָּה קְטַנִּים קְטַנּוֹת",
+     "catán, ctaná, ctanim, ctanot"
+    ],
+    [
+     "frío",
+     "קַר קָרָה קָרִים קָרוֹת",
+     "car, cará, carim, carot"
+    ],
+    [
+     "caliente",
+     "חַם חַמָּה חַמִּים חַמּוֹת",
+     "jam, jamá, jamim, jamot"
+    ],
+    [
+     "nuevo",
+     "חָדָשׁ חֲדָשָׁה חֲדָשִׁים חֲדָשׁוֹת",
+     "jadash, jadashá, jadashim, jadashot"
+    ],
+    [
+     "viejo (cosa)",
+     "יָשָׁן יְשָׁנָה יְשָׁנִים יְשָׁנוֹת",
+     "iashán, ieshaná, ieshanim, ieshanot"
+    ],
+    [
+     "joven",
+     "צָעִיר צְעִירָה צְעִירִים צְעִירוֹת",
+     "tsair, tseirá, tseirim, tseirot"
+    ],
+    [
+     "anciano",
+     "זָקֵן זְקֵנָה זְקֵנִים זְקֵנוֹת",
+     "zakén, zkená, zkenim, zkenot"
+    ],
+    [
+     "simpático",
+     "נֶחְמָד נֶחְמָדָה נֶחְמָדִים נֶחְמָדוֹת",
+     "nejmad, nejmadá, nejmadim, nejmadot"
+    ],
+    [
+     "importante",
+     "חָשׁוּב חֲשׁוּבָה חֲשׁוּבִים חֲשׁוּבוֹת",
+     "jashuv, jashuvá, jashuvim, jashuvot"
+    ],
+    [
+     "interesante",
+     "מְעַנְיֵן מְעַנְיֶנֶת מְעַנְיְנִים מְעַנְיְנוֹת",
+     "meanién, meaniénet, meanienim, meanienot"
+    ],
+    [
+     "especial",
+     "מְיֻחָד מְיֻחֶדֶת מְיֻחָדִים מְיֻחָדוֹת",
+     "meiujad, meiujédet, meiujadim, meiujadot"
+    ]
+   ],
+   "caption": "Los adjetivos del capítulo en sus 4 formas [^libro:p. 51-55]."
+  },
+  {
+   "type": "callout",
+   "kind": "pattern",
+   "title": "Adjetivos en *-et*",
+   "text": "Algunos femeninos terminan en **־ֶת** *-et* en vez de *-á*: *meanién → meaniénet*, *meiujad → meiujédet* [^libro:p. 55]."
+  },
+  {
+   "type": "callout",
+   "kind": "key",
+   "title": "Concordancia con plurales raros",
+   "text": "Si un sustantivo tiene un plural irregular, el adjetivo igual sigue la regla de su género: *rejov catán → rejovot ctanim* (calle es masculino), *ishá iafá → nashim iafot* (mujer es femenino) [^libro:p. 56-57]."
+  },
+  {
+   "type": "heading",
+   "text": "Tres frases que se parecen"
+  },
+  {
+   "type": "text",
+   "simple": "- *talmid tov* = un alumno bueno\n- *hatalmid tov* = **el alumno es bueno** (el adjetivo es el predicado, sin *ha-*)\n- *hatalmid hatov* = **el alumno bueno** (el adjetivo lleva *ha-* también) [^libro:p. 57-58]",
+   "detailed": "La presencia o ausencia de *ha-* en el adjetivo cambia todo:\n\n- *talmid tov* = un alumno bueno (frase nominal indefinida).\n- *hatalmid tov* = **el alumno es bueno**. Como no hay verbo *ser*, el adjetivo sin artículo después de un sustantivo definido funciona como predicado.\n- *hatalmid hatov* = **el alumno bueno**. Cuando el adjetivo describe a un sustantivo definido, lleva **también** el artículo: *habáit hacatán iafé* = la casa pequeña es linda (literalmente \"la casa la pequeña linda\") [^libro:p. 57-58].\n\nCon pronombres o nombres propios: *Hu iéled tov* = Él es un niño bueno; *Janá morá tová* = Ana es una buena maestra [^libro:p. 52]."
+  },
+  {
+   "type": "callout",
+   "kind": "mistake",
+   "title": "El artículo en el adjetivo",
+   "text": "*Haiéled tov* no es \"el niño bueno\" sino \"el niño **es** bueno\". Para \"el niño bueno\" decí *haiéled hatov*."
+  }
+ ],
+ "examples": [
+  {
+   "title": "Concordar",
+   "difficulty": "basic",
+   "problem": "Traducí: *niñas simpáticas*.",
+   "steps": [
+    {
+     "text": "*niñas* = *ieladot* (femenino plural)."
+    },
+    {
+     "text": "El adjetivo va detrás, en femenino plural: *nejmadot*."
+    }
+   ],
+   "answer": "*ieladot nejmadot*"
+  },
+  {
+   "title": "Predicado o atributo",
+   "difficulty": "standard",
+   "problem": "Traducí: *La vivienda nueva es linda.*",
+   "steps": [
+    {
+     "text": "\"La vivienda\" = *hadirá*."
+    },
+    {
+     "text": "\"nueva\" describe a un sustantivo definido → lleva *ha-*: *hajadashá*.",
+     "uses": [
+      "adjetivos"
+     ]
+    },
+    {
+     "text": "\"es linda\" = predicado, sin artículo ni verbo: *iafá*."
+    }
+   ],
+   "answer": "*Hadirá hajadashá iafá.*"
+  },
+  {
+   "title": "Plural irregular",
+   "difficulty": "exam",
+   "problem": "Pasá a plural: *rejov catán* (calle pequeña) y *milá tová* (palabra buena).",
+   "steps": [
+    {
+     "text": "*rejov* → *rejovot* (plural en *-ot*, pero sigue siendo masculino).",
+     "uses": [
+      "sustantivos"
+     ]
+    },
+    {
+     "text": "El adjetivo usa la regla masculina: *ctanim*."
+    },
+    {
+     "text": "*milá* → *milim* (plural en *-im*, pero femenino); el adjetivo usa *-ot*: *tovot*."
+    }
+   ],
+   "answer": "*rejovot ctanim* · *milim tovot*"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "¿Cuál es correcto para *alumnas buenas*?",
+   "options": [
+    "talmidot tovot",
+    "tovot talmidot",
+    "talmidot tovim",
+    "talmidot tová"
+   ],
+   "answer": 0,
+   "why": "Va detrás y concuerda: femenino plural *tovot*.",
+   "wrong": [
+    null,
+    "El adjetivo va **después** del sustantivo.",
+    "*Tovim* es masculino plural.",
+    "*Tová* es singular."
+   ],
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "q": "*Hasefer hajadash* significa…",
+   "options": [
+    "el libro nuevo",
+    "el libro es nuevo",
+    "un libro nuevo",
+    "los libros nuevos"
+   ],
+   "answer": 0,
+   "why": "Los dos llevan *ha-*: es atributo, no predicado.",
+   "wrong": [
+    null,
+    "Para *es nuevo* el adjetivo iría sin *ha-*: *haséfer jadash*.",
+    "*Un libro nuevo* sería *séfer jadash*.",
+    "Está en singular."
+   ],
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "q": "Femenino de *meanién* (interesante):",
+   "options": [
+    "meaniénet",
+    "meaniená",
+    "meanienot",
+    "meanienim"
+   ],
+   "answer": 0,
+   "why": "Es de los adjetivos en *-et*.",
+   "wrong": [
+    null,
+    "Este adjetivo forma el femenino en *-et*, no en *-á*.",
+    "*Meanienot* es plural femenino.",
+    "*Meanienim* es plural masculino."
+   ],
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "q": "Plural de *ishá iafá*:",
+   "options": [
+    "nashim iafot",
+    "nashim iafim",
+    "ishot iafot",
+    "anashim iafim"
+   ],
+   "answer": 0,
+   "why": "*Nashim* es femenino aunque termine en *-im*; el adjetivo va en *-ot*.",
+   "wrong": [
+    null,
+    "El adjetivo sigue el género (femenino), no la terminación.",
+    "El plural de *ishá* es *nashim*.",
+    "*Anashim* es personas/hombres."
+   ],
+   "difficulty": "hard"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "טוֹב · טוֹבָה",
+   "back": "bueno · buena"
+  },
+  {
+   "front": "גָּדוֹל · קָטָן",
+   "back": "grande · pequeño"
+  },
+  {
+   "front": "חָדָשׁ · יָשָׁן",
+   "back": "nuevo · viejo"
+  },
+  {
+   "front": "הַתַּלְמִיד טוֹב",
+   "back": "el alumno **es** bueno"
+  },
+  {
+   "front": "הַתַּלְמִיד הַטּוֹב",
+   "back": "el alumno bueno"
+  }
+ ],
+ "keyPoints": [
+  "El adjetivo va detrás y concuerda en género y número.",
+  "Con sustantivo definido, el adjetivo atributo también lleva *ha-*.",
+  "Sin *ha-*, el adjetivo es el predicado (\"es…\").",
+  "Los plurales irregulares no cambian el género del adjetivo."
+ ]
+}

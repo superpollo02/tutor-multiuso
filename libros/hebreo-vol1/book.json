@@ -1,0 +1,59 @@
+{
+ "meta": {
+  "id": "hebreo-vol1",
+  "title": "Hebreo desde cero · Volumen 1",
+  "subtitle": "Del alef-bet al infinitivo: los capítulos 1 a 10 del Libro de Apoyo, para aprender solo y a tu ritmo.",
+  "subject": "Hebreo moderno",
+  "audience": "Autodidacta hispanohablante",
+  "language": "es",
+  "basedOn": "material",
+  "look": "modern",
+  "purpose": "interest",
+  "unitName": "Capítulo",
+  "created": "2026-12-21",
+  "intro": "El hebreo tiene fama de difícil: otra escritura, otra dirección, sin vocales. Pero tiene una lógica muy limpia. Con 22 letras y la idea de **raíz de tres letras** se abre un idioma que tiene más de 3000 años y que hoy se habla en las calles de Tel Aviv. Este volumen recorre los primeros 10 capítulos del *Libro de Apoyo*, en su orden y con su transcripción.",
+  "disclaimer": "Generado con IA a partir del *Libro de Apoyo* (capítulos 1-10). La transcripción sigue la del libro. Ante cualquier duda, consultá el libro original."
+ },
+ "features": {
+  "levels": true,
+  "examples": true,
+  "stepByStep": true,
+  "linking": true,
+  "patterns": true,
+  "interactives": true,
+  "quizzes": true,
+  "flashcards": true,
+  "test": false,
+  "glance": true,
+  "citations": true,
+  "map": true,
+  "wordsToggle": true
+ },
+ "levels": [
+  "simple",
+  "detailed",
+  "eli5"
+ ],
+ "settings": {
+  "minExamples": 3
+ },
+ "order": [
+  "alefbet",
+  "pronombres",
+  "sustantivos",
+  "donde",
+  "hay",
+  "adjetivos",
+  "verbos-1",
+  "verbos-2",
+  "verbos-3",
+  "infinitivo"
+ ],
+ "sources": [
+  {
+   "id": "libro",
+   "title": "Libro de Apoyo: curso de hebreo para hispanohablantes",
+   "note": "PDF provisto por el usuario (Libro de Apoyo_compressed.pdf), 378 págs. Se citan los números de página impresos en el libro."
+  }
+ ]
+}

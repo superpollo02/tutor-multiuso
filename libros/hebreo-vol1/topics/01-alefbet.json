@@ -1,0 +1,647 @@
+{
+ "id": "alefbet",
+ "title": "El alfabeto hebreo y las vocales",
+ "minutes": 30,
+ "summary": "22 letras, todas consonantes, que se leen de derecha a izquierda; las vocales son puntos y rayitas.",
+ "goals": [
+  "Reconocer las 22 letras y sus 5 formas finales",
+  "Leer una sílaba con letra + vocal",
+  "Saber qué letras cambian de sonido con un punto adentro"
+ ],
+ "blocks": [
+  {
+   "type": "text",
+   "simple": "El hebreo se escribe y se lee **de derecha a izquierda**. Su alfabeto tiene **22 letras**, y 5 de ellas cambian de forma cuando caen al final de una palabra, aunque suenan igual [^libro:p. 11].",
+   "detailed": "El hebreo se escribe y se lee **de derecha a izquierda**. Su alfabeto tiene **22 letras**, y 5 de ellas (כ מ נ פ צ) tienen una forma distinta al final de palabra (ך ם ן ף ץ), con el mismo sonido [^libro:p. 11].\n\nNo hay mayúsculas. Hay dos tipos de letra: la **de imprenta** (libros, diarios, carteles) y la **cursiva** (cartas, notas, todo lo escrito a mano).",
+   "eli5": "Imaginá que abrís un libro desde la última página y leés cada renglón empezando por la derecha. Así funciona el hebreo. Tiene 22 letras, y cinco de ellas se ponen un \"disfraz\" cuando quedan últimas en la palabra."
+  },
+  {
+   "type": "text",
+   "simple": "Todas las letras son **consonantes**. Las vocales se marcan con **puntos y rayitas** debajo, encima o al lado de la letra. En la vida diaria (diarios, subtítulos, carteles) casi nunca se escriben: se lee por contexto [^libro:p. 11].",
+   "detailed": "Todas las letras son **consonantes**, aunque algunas (א ה ו י) a veces sirven de apoyo para vocales. Las vocales se marcan con un sistema de signos (*nikud*) debajo, encima y al lado de las letras. Aparecen en textos sagrados, poesía, libros infantiles y materiales para aprender; en diarios, libros comunes y subtítulos **no se escriben**, así que para leer hay que conocer la palabra o deducirla del contexto [^libro:p. 11]. El libro (y este resumen) usa vocales para facilitar la lectura.",
+   "eli5": "Es como si escribiéramos \"cs\" y todos entendieran \"casa\" porque ya conocen la palabra. Los puntitos son una ayuda para principiantes, como las rueditas de una bici."
+  },
+  {
+   "type": "heading",
+   "text": "Las letras"
+  },
+  {
+   "type": "widget",
+   "widget": "alefbet",
+   "title": "Explorá el alef-bet",
+   "props": {
+    "letters": [
+     {
+      "l": "א",
+      "name": "Álef",
+      "snd": "muda (toma el sonido de la vocal)",
+      "cv": "'"
+     },
+     {
+      "l": "בּ",
+      "name": "Bet",
+      "snd": "B",
+      "cv": "b"
+     },
+     {
+      "l": "ב",
+      "name": "Vet",
+      "snd": "V",
+      "cv": "v"
+     },
+     {
+      "l": "ג",
+      "name": "Guímel",
+      "snd": "G (siempre como en *gato*)",
+      "cv": "g"
+     },
+     {
+      "l": "ד",
+      "name": "Dálet",
+      "snd": "D",
+      "cv": "d"
+     },
+     {
+      "l": "ה",
+      "name": "He",
+      "snd": "H aspirada (muda al final)",
+      "cv": "h"
+     },
+     {
+      "l": "ו",
+      "name": "Vav",
+      "snd": "V (y también O / U)",
+      "cv": "v"
+     },
+     {
+      "l": "ז",
+      "name": "Záin",
+      "snd": "Z (zumbido, como un moscardón)",
+      "cv": "z"
+     },
+     {
+      "l": "ח",
+      "name": "Jet",
+      "snd": "J aspirada",
+      "cv": "j"
+     },
+     {
+      "l": "ט",
+      "name": "Tet",
+      "snd": "T",
+      "cv": "t"
+     },
+     {
+      "l": "י",
+      "name": "Yod",
+      "snd": "Y / I",
+      "cv": "i"
+     },
+     {
+      "l": "כּ",
+      "name": "Kaf",
+      "snd": "K",
+      "cv": "k"
+     },
+     {
+      "l": "כ",
+      "name": "Jaf",
+      "snd": "J",
+      "cv": "j",
+      "fin": "ך"
+     },
+     {
+      "l": "ל",
+      "name": "Lámed",
+      "snd": "L",
+      "cv": "l"
+     },
+     {
+      "l": "מ",
+      "name": "Mem",
+      "snd": "M",
+      "cv": "m",
+      "fin": "ם"
+     },
+     {
+      "l": "נ",
+      "name": "Nun",
+      "snd": "N",
+      "cv": "n",
+      "fin": "ן"
+     },
+     {
+      "l": "ס",
+      "name": "Sámej",
+      "snd": "S",
+      "cv": "s"
+     },
+     {
+      "l": "ע",
+      "name": "Ain",
+      "snd": "muda (toma el sonido de la vocal)",
+      "cv": "'"
+     },
+     {
+      "l": "פּ",
+      "name": "Pe",
+      "snd": "P",
+      "cv": "p"
+     },
+     {
+      "l": "פ",
+      "name": "Fe",
+      "snd": "F",
+      "cv": "f",
+      "fin": "ף"
+     },
+     {
+      "l": "צ",
+      "name": "Tsadi",
+      "snd": "TS",
+      "cv": "ts",
+      "fin": "ץ"
+     },
+     {
+      "l": "ק",
+      "name": "Kof",
+      "snd": "K",
+      "cv": "k"
+     },
+     {
+      "l": "ר",
+      "name": "Resh",
+      "snd": "R",
+      "cv": "r"
+     },
+     {
+      "l": "שׁ",
+      "name": "Shin",
+      "snd": "SH",
+      "cv": "sh"
+     },
+     {
+      "l": "שׂ",
+      "name": "Sin",
+      "snd": "S",
+      "cv": "s"
+     },
+     {
+      "l": "ת",
+      "name": "Tav",
+      "snd": "T",
+      "cv": "t"
+     }
+    ],
+    "vowels": [
+     {
+      "mk": "◌ַ",
+      "name": "Pataj",
+      "v": "a"
+     },
+     {
+      "mk": "◌ָ",
+      "name": "Camáts",
+      "v": "a"
+     },
+     {
+      "mk": "◌ֵ",
+      "name": "Tseré",
+      "v": "e"
+     },
+     {
+      "mk": "◌ֶ",
+      "name": "Segol",
+      "v": "e"
+     },
+     {
+      "mk": "◌ִ",
+      "name": "Jiric",
+      "v": "i"
+     },
+     {
+      "mk": "◌ֹ",
+      "name": "Jolam",
+      "v": "o"
+     },
+     {
+      "mk": "◌ֻ",
+      "name": "Cubúts",
+      "v": "u"
+     }
+    ]
+   },
+   "caption": "Tocá cada letra para ver su nombre, su sonido y su forma final. Después pasá a *Practicar sílabas*: leé la sílaba (letra + vocal) y elegí cómo suena. Si tu navegador tiene voz en hebreo, también la vas a escuchar."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Letra",
+    "Nombre",
+    "Sonido",
+    "Final"
+   ],
+   "rows": [
+    [
+     "**א**",
+     "Álef",
+     "muda (toma el sonido de la vocal)",
+     "—"
+    ],
+    [
+     "**בּ**",
+     "Bet",
+     "B",
+     "—"
+    ],
+    [
+     "**ב**",
+     "Vet",
+     "V",
+     "—"
+    ],
+    [
+     "**ג**",
+     "Guímel",
+     "G (siempre como en *gato*)",
+     "—"
+    ],
+    [
+     "**ד**",
+     "Dálet",
+     "D",
+     "—"
+    ],
+    [
+     "**ה**",
+     "He",
+     "H aspirada (muda al final)",
+     "—"
+    ],
+    [
+     "**ו**",
+     "Vav",
+     "V (y también O / U)",
+     "—"
+    ],
+    [
+     "**ז**",
+     "Záin",
+     "Z (zumbido, como un moscardón)",
+     "—"
+    ],
+    [
+     "**ח**",
+     "Jet",
+     "J aspirada",
+     "—"
+    ],
+    [
+     "**ט**",
+     "Tet",
+     "T",
+     "—"
+    ],
+    [
+     "**י**",
+     "Yod",
+     "Y / I",
+     "—"
+    ],
+    [
+     "**כּ**",
+     "Kaf",
+     "K",
+     "—"
+    ],
+    [
+     "**כ**",
+     "Jaf",
+     "J",
+     "ך"
+    ],
+    [
+     "**ל**",
+     "Lámed",
+     "L",
+     "—"
+    ],
+    [
+     "**מ**",
+     "Mem",
+     "M",
+     "ם"
+    ],
+    [
+     "**נ**",
+     "Nun",
+     "N",
+     "ן"
+    ],
+    [
+     "**ס**",
+     "Sámej",
+     "S",
+     "—"
+    ],
+    [
+     "**ע**",
+     "Ain",
+     "muda (toma el sonido de la vocal)",
+     "—"
+    ],
+    [
+     "**פּ**",
+     "Pe",
+     "P",
+     "—"
+    ],
+    [
+     "**פ**",
+     "Fe",
+     "F",
+     "ף"
+    ],
+    [
+     "**צ**",
+     "Tsadi",
+     "TS",
+     "ץ"
+    ],
+    [
+     "**ק**",
+     "Kof",
+     "K",
+     "—"
+    ],
+    [
+     "**ר**",
+     "Resh",
+     "R",
+     "—"
+    ],
+    [
+     "**שׁ**",
+     "Shin",
+     "SH",
+     "—"
+    ],
+    [
+     "**שׂ**",
+     "Sin",
+     "S",
+     "—"
+    ],
+    [
+     "**ת**",
+     "Tav",
+     "T",
+     "—"
+    ]
+   ],
+   "caption": "Las letras de imprenta, en el orden del alfabeto [^libro:p. 12-14]."
+  },
+  {
+   "type": "callout",
+   "kind": "key",
+   "title": "Un punto que cambia el sonido",
+   "text": "Tres letras suenan distinto según tengan o no un punto adentro: **בּ** = B, **ב** = V · **כּ** = K, **כ** = J · **פּ** = P, **פ** = F [^libro:p. 12]. Al comienzo de palabra llevan siempre el punto: si oís \"j\" al principio, es **ח** (*jajam*, *jadash*); si oís \"v\", es **ו** (*vav*, *vatic*) [^libro:p. 22]."
+  },
+  {
+   "type": "heading",
+   "text": "Las vocales"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Sonido",
+    "Signo (sobre א)",
+    "Nombre"
+   ],
+   "rows": [
+    [
+     "A (*pan*)",
+     "אַ · אָ · אֲ",
+     "Pataj · Camáts · Jataf-Pataj"
+    ],
+    [
+     "E (*ser*)",
+     "אֵ · אֶ · אֱ",
+     "Tseré · Segol · Jataf-Segol"
+    ],
+    [
+     "I (*fin*)",
+     "אִ",
+     "Jiric"
+    ],
+    [
+     "O (*sol*)",
+     "אֹ · וֹ · אֳ",
+     "Jolam · Jolam con vav · Jataf-Camáts"
+    ],
+    [
+     "U (*sur*)",
+     "אֻ · וּ",
+     "Cubúts · Shuruc"
+    ],
+    [
+     "muda",
+     "אְ",
+     "Shvá"
+    ]
+   ],
+   "caption": "Las vocales hebreas, agrupadas por sonido [^libro:p. 15]."
+  },
+  {
+   "type": "text",
+   "simple": "El **Shvá** (dos puntitos verticales) casi siempre es mudo y marca el final de una sílaba: en *ulpán* (אוּלְפָּן), la ל lleva shvá [^libro:p. 15].",
+   "detailed": "El **Shvá** (dos puntitos verticales) casi siempre es mudo y marca el final de una sílaba: en *ulpán* (אוּלְפָּן), la ל lleva shvá y no suena ninguna vocal después de ella [^libro:p. 15]. Las 4 letras **guturales** (א ה ח ע) no pueden llevar shvá; en su lugar reciben una vocal \"corta\" (*jataf*): Jataf-Pataj (a), Jataf-Segol (e) o Jataf-Camáts (o) [^libro:p. 16]."
+  },
+  {
+   "type": "callout",
+   "kind": "tip",
+   "title": "La vav y la yod hacen doble trabajo",
+   "text": "**ו** es V, pero con un punto arriba (**וֹ**) es O y con un punto en el medio (**וּ**) es U. **י** es Y, y después de una letra con *jiric* alarga la I (**מִי** = *mi*) [^libro:p. 12-13]."
+  },
+  {
+   "type": "callout",
+   "kind": "note",
+   "title": "La conjunción \"y\"",
+   "text": "\"Y\" en hebreo es la letra **ו** pegada a la palabra siguiente: *aní veatá* (אֲנִי וְאַתָּה) = yo y tú [^libro:p. 22]."
+  },
+  {
+   "type": "callout",
+   "kind": "eli5",
+   "title": "Para recordar",
+   "text": "Las letras son el esqueleto de la palabra; las vocales son la ropa. Un lector experto reconoce a sus amigos aunque estén sin ropa."
+  }
+ ],
+ "examples": [
+  {
+   "title": "Leer una sílaba",
+   "difficulty": "basic",
+   "problem": "¿Cómo se lee **שָׁ**?",
+   "steps": [
+    {
+     "text": "Identificá la letra: tiene un punto arriba a la **derecha**, así que es **Shin** (SH).",
+     "why": "Con el punto a la izquierda sería Sin (S)."
+    },
+    {
+     "text": "Identificá la vocal: la rayita con un palito debajo es **Camáts**, que suena A."
+    }
+   ],
+   "answer": "*sha*"
+  },
+  {
+   "title": "Leer una palabra",
+   "difficulty": "standard",
+   "problem": "Leé de derecha a izquierda: **שָׁלוֹם**",
+   "steps": [
+    {
+     "text": "**שָׁ** = *sha* (Shin + Camáts)."
+    },
+    {
+     "text": "**לוֹ** = *lo* (Lámed + vav con punto arriba = O).",
+     "why": "La וֹ con punto arriba funciona como vocal O, no como consonante."
+    },
+    {
+     "text": "**ם** es Mem en forma final = M.",
+     "why": "Es la forma que toma מ al final de palabra."
+    }
+   ],
+   "answer": "*shalom* (paz, hola)"
+  },
+  {
+   "title": "Detectar la letra por el sonido",
+   "difficulty": "exam",
+   "problem": "Escuchás una palabra que empieza con el sonido \"j\" y otra que empieza con \"v\". ¿Con qué letras se escriben?",
+   "steps": [
+    {
+     "text": "Al comienzo de palabra, כ lleva siempre el punto (כּ = K), así que un \"j\" inicial no puede ser כ.",
+     "why": "Por eso el \"j\" inicial es **ח** (Jet).",
+     "uses": [
+      "alefbet"
+     ]
+    },
+    {
+     "text": "Del mismo modo, ב al comienzo lleva punto (בּ = B), así que un \"v\" inicial es **ו** (Vav)."
+    }
+   ],
+   "answer": "\"j\" inicial → **ח**; \"v\" inicial → **ו**"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "¿En qué dirección se lee el hebreo?",
+   "options": [
+    "De derecha a izquierda",
+    "De izquierda a derecha",
+    "De arriba abajo",
+    "Depende del texto"
+   ],
+   "answer": 0,
+   "why": "El hebreo siempre se escribe y se lee de derecha a izquierda.",
+   "wrong": [
+    null,
+    "Así se lee el español.",
+    "Así se escribían tradicionalmente el chino y el japonés.",
+    "Es siempre igual, en cualquier texto."
+   ],
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "q": "¿Cuántas letras tiene el alfabeto hebreo?",
+   "options": [
+    "22",
+    "27",
+    "26",
+    "5"
+   ],
+   "answer": 0,
+   "why": "22 letras; 5 tienen además una forma final.",
+   "wrong": [
+    null,
+    "27 sale de sumar las 5 formas finales, que no son letras nuevas.",
+    "Son las letras del alfabeto latino.",
+    "5 son solo las letras con forma final."
+   ],
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "q": "¿Qué sonido tiene **פ** (sin punto)?",
+   "options": [
+    "F",
+    "P",
+    "B",
+    "V"
+   ],
+   "answer": 0,
+   "why": "Sin punto es Fe (F); con punto, פּ, es Pe (P).",
+   "wrong": [
+    null,
+    "P es la misma letra **con** punto: פּ.",
+    "B es בּ (Bet).",
+    "V es ב (Vet) o ו (Vav)."
+   ],
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "q": "En los diarios israelíes, las vocales normalmente **no** se escriben.",
+   "answer": true,
+   "why": "Las vocales aparecen en textos sagrados, poesía, libros infantiles y para aprender; en la vida diaria se omiten.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "q": "¿Cuál de estas es una forma **final**?",
+   "options": [
+    "ם",
+    "מ",
+    "ס",
+    "ט"
+   ],
+   "answer": 0,
+   "why": "ם es la Mem al final de palabra.",
+   "wrong": [
+    null,
+    "מ es la Mem normal, de comienzo o mitad de palabra.",
+    "ס es Sámej, que no tiene forma final.",
+    "ט es Tet, que no tiene forma final."
+   ],
+   "difficulty": "easy"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "בּ / ב",
+   "back": "Bet (B) / Vet (V)"
+  },
+  {
+   "front": "כּ / כ / ך",
+   "back": "Kaf (K) / Jaf (J) / Jaf final"
+  },
+  {
+   "front": "פּ / פ / ף",
+   "back": "Pe (P) / Fe (F) / Fe final"
+  },
+  {
+   "front": "שׁ / שׂ",
+   "back": "Shin (SH, punto a la derecha) / Sin (S, punto a la izquierda)"
+  },
+  {
+   "front": "וֹ · וּ",
+   "back": "O (Jolam) · U (Shuruc)"
+  }
+ ],
+ "keyPoints": [
+  "Se lee de derecha a izquierda; 22 letras, todas consonantes.",
+  "Cinco letras tienen forma final: ך ם ן ף ץ.",
+  "בּ/ב, כּ/כ, פּ/פ cambian de sonido según tengan punto.",
+  "Las vocales son signos; en la vida diaria no se escriben.",
+  "\"Y\" es la letra ו pegada a la palabra siguiente."
+ ]
+}

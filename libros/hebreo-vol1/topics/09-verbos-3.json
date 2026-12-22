@@ -1,0 +1,510 @@
+{
+ "id": "verbos-3",
+ "title": "El presente: tercer grupo · ¿Por qué? Porque…",
+ "minutes": 20,
+ "uses": [
+  "verbos-2"
+ ],
+ "summary": "Verbos cuya raíz termina en ה: *rotsé, shoté, coné, roé*… con infinitivo en *-ot*. Más: *lama / madúa* y *ki*.",
+ "goals": [
+  "Conjugar el tercer grupo en presente",
+  "Reconocer su infinitivo en *-ot*",
+  "Preguntar y responder *por qué*"
+ ],
+ "blocks": [
+  {
+   "type": "text",
+   "simple": "El **tercer grupo** tiene **ה** como tercera letra de la raíz. Su presente termina en *-é, -á, -im, -ot* y su infinitivo siempre en **־וֹת** *-ot*: *lirtsot*, *lishtot* [^libro:p. 75].",
+   "eli5": "Los verbos de este grupo terminan con una ה callada, como un suspiro: *rotsé*, *shoté*. Y su infinitivo siempre termina en *-ot*."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Verbo",
+    "Infinitivo",
+    "m. sing.",
+    "f. sing.",
+    "m. pl.",
+    "f. pl."
+   ],
+   "rows": [
+    [
+     "querer",
+     "לִרְצוֹת *lirtsot*",
+     "רוֹצֶה *rotsé*",
+     "רוֹצָה *rotsá*",
+     "רוֹצִים *rotsim*",
+     "רוֹצוֹת *rotsot*"
+    ],
+    [
+     "beber",
+     "לִשְׁתּוֹת *lishtot*",
+     "שׁוֹתֶה *shoté*",
+     "שׁוֹתָה *shotá*",
+     "שׁוֹתִים *shotim*",
+     "שׁוֹתוֹת *shotot*"
+    ],
+    [
+     "comprar",
+     "לִקְנוֹת *licnot*",
+     "קוֹנֶה *coné*",
+     "קוֹנָה *coná*",
+     "קוֹנִים *conim*",
+     "קוֹנוֹת *conot*"
+    ],
+    [
+     "ver",
+     "לִרְאוֹת *lir'ot*",
+     "רוֹאֶה *ro'é*",
+     "רוֹאָה *ro'á*",
+     "רוֹאִים *ro'im*",
+     "רוֹאוֹת *ro'ot*"
+    ],
+    [
+     "construir",
+     "לִבְנוֹת *livnot*",
+     "בּוֹנֶה *boné*",
+     "בּוֹנָה *boná*",
+     "בּוֹנִים *bonim*",
+     "בּוֹנוֹת *bonot*"
+    ],
+    [
+     "hacer",
+     "לַעֲשׂוֹת *laasot*",
+     "עוֹשֶׂה *osé*",
+     "עוֹשָׂה *osá*",
+     "עוֹשִׂים *osim*",
+     "עוֹשׂוֹת *osot*"
+    ],
+    [
+     "subir",
+     "לַעֲלוֹת *laalot*",
+     "עוֹלֶה *olé*",
+     "עוֹלָה *olá*",
+     "עוֹלִים *olim*",
+     "עוֹלוֹת *olot*"
+    ],
+    [
+     "responder",
+     "לַעֲנוֹת *laanot*",
+     "עוֹנֶה *oné*",
+     "עוֹנָה *oná*",
+     "עוֹנִים *onim*",
+     "עוֹנוֹת *onot*"
+    ]
+   ],
+   "caption": "Tercer grupo en presente [^libro:p. 75-76]."
+  },
+  {
+   "type": "widget",
+   "widget": "conjugador",
+   "title": "Conjugador: tercer grupo",
+   "props": {
+    "verbs": [
+     {
+      "es": "querer",
+      "inf": "לִרְצוֹת",
+      "infT": "lirtsot",
+      "f": [
+       [
+        "רוֹצֶה",
+        "rotsé"
+       ],
+       [
+        "רוֹצָה",
+        "rotsá"
+       ],
+       [
+        "רוֹצִים",
+        "rotsim"
+       ],
+       [
+        "רוֹצוֹת",
+        "rotsot"
+       ]
+      ]
+     },
+     {
+      "es": "beber",
+      "inf": "לִשְׁתּוֹת",
+      "infT": "lishtot",
+      "f": [
+       [
+        "שׁוֹתֶה",
+        "shoté"
+       ],
+       [
+        "שׁוֹתָה",
+        "shotá"
+       ],
+       [
+        "שׁוֹתִים",
+        "shotim"
+       ],
+       [
+        "שׁוֹתוֹת",
+        "shotot"
+       ]
+      ]
+     },
+     {
+      "es": "comprar",
+      "inf": "לִקְנוֹת",
+      "infT": "licnot",
+      "f": [
+       [
+        "קוֹנֶה",
+        "coné"
+       ],
+       [
+        "קוֹנָה",
+        "coná"
+       ],
+       [
+        "קוֹנִים",
+        "conim"
+       ],
+       [
+        "קוֹנוֹת",
+        "conot"
+       ]
+      ]
+     },
+     {
+      "es": "ver",
+      "inf": "לִרְאוֹת",
+      "infT": "lir'ot",
+      "f": [
+       [
+        "רוֹאֶה",
+        "ro'é"
+       ],
+       [
+        "רוֹאָה",
+        "ro'á"
+       ],
+       [
+        "רוֹאִים",
+        "ro'im"
+       ],
+       [
+        "רוֹאוֹת",
+        "ro'ot"
+       ]
+      ]
+     },
+     {
+      "es": "construir",
+      "inf": "לִבְנוֹת",
+      "infT": "livnot",
+      "f": [
+       [
+        "בּוֹנֶה",
+        "boné"
+       ],
+       [
+        "בּוֹנָה",
+        "boná"
+       ],
+       [
+        "בּוֹנִים",
+        "bonim"
+       ],
+       [
+        "בּוֹנוֹת",
+        "bonot"
+       ]
+      ]
+     },
+     {
+      "es": "hacer",
+      "inf": "לַעֲשׂוֹת",
+      "infT": "laasot",
+      "f": [
+       [
+        "עוֹשֶׂה",
+        "osé"
+       ],
+       [
+        "עוֹשָׂה",
+        "osá"
+       ],
+       [
+        "עוֹשִׂים",
+        "osim"
+       ],
+       [
+        "עוֹשׂוֹת",
+        "osot"
+       ]
+      ]
+     },
+     {
+      "es": "subir",
+      "inf": "לַעֲלוֹת",
+      "infT": "laalot",
+      "f": [
+       [
+        "עוֹלֶה",
+        "olé"
+       ],
+       [
+        "עוֹלָה",
+        "olá"
+       ],
+       [
+        "עוֹלִים",
+        "olim"
+       ],
+       [
+        "עוֹלוֹת",
+        "olot"
+       ]
+      ]
+     },
+     {
+      "es": "responder",
+      "inf": "לַעֲנוֹת",
+      "infT": "laanot",
+      "f": [
+       [
+        "עוֹנֶה",
+        "oné"
+       ],
+       [
+        "עוֹנָה",
+        "oná"
+       ],
+       [
+        "עוֹנִים",
+        "onim"
+       ],
+       [
+        "עוֹנוֹת",
+        "onot"
+       ]
+      ]
+     }
+    ]
+   },
+   "caption": "Fijate que el masculino singular termina en *-é* y el femenino en *-á*: solo cambia la vocal."
+  },
+  {
+   "type": "callout",
+   "kind": "key",
+   "title": "Ser o no ser",
+   "text": "**לִהְיוֹת** *lihiot* (ser, estar) también es de este grupo, pero **no se conjuga en presente**. *Lihiot o lo lihiot?* = ¿Ser o no ser? [^libro:p. 76]"
+  },
+  {
+   "type": "heading",
+   "text": "¿Por qué? Porque…"
+  },
+  {
+   "type": "text",
+   "simple": "**לָמָּה?** *Lama?* o **מַדּוּעַ?** *Madúa?* = ¿Por qué? Se responde con **כִּי** *ki* = porque [^libro:p. 76].",
+   "detailed": "**לָמָּה?** *Lama?* o **מַדּוּעַ?** *Madúa?* = ¿Por qué? (las dos sirven). Se responde con **כִּי** *ki* = porque:\n\n- *Lama atá lo ba?* — *Ki aní holej habáita.* (¿Por qué no venís? Porque voy a casa.)\n- *Madúa at holéjet ajshav?* — *Ki iesh harbé avodá babáit.* (¿Por qué te vas ahora? Porque hay mucho trabajo en casa.) [^libro:p. 76]"
+  },
+  {
+   "type": "callout",
+   "kind": "note",
+   "title": "*De chocolate*",
+   "text": "Para decir *de qué está hecho* algo se usa la misma *mi-* de procedencia: *ugá mishocolad* = torta de chocolate [^libro:p. 78]."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Hebreo",
+    "Español"
+   ],
+   "rows": [
+    [
+     "מִלּוֹן *milón*",
+     "diccionario"
+    ],
+    [
+     "בְּלִי *bli*",
+     "sin"
+    ],
+    [
+     "תֵּה *te*",
+     "té"
+    ],
+    [
+     "עוּגָה *ugá*",
+     "torta"
+    ],
+    [
+     "חֲנוּת / חֲנוּיוֹת *janut / januiot*",
+     "tienda / tiendas"
+    ],
+    [
+     "עִתּוֹן *itón*",
+     "diario"
+    ],
+    [
+     "בְּבַקָּשָׁה *bevacashá*",
+     "por favor"
+    ],
+    [
+     "מַזָּל *mazal*",
+     "suerte"
+    ]
+   ],
+   "caption": "Pequeño diccionario [^libro:p. 77]."
+  }
+ ],
+ "examples": [
+  {
+   "title": "Conjugar",
+   "difficulty": "basic",
+   "problem": "Traducí: *Ellos quieren comprar libros.*",
+   "steps": [
+    {
+     "text": "*Ellos* = *hem*; masculino plural de *rotsé* → *rotsim*."
+    },
+    {
+     "text": "Después de *querer* va infinitivo: *licnot*."
+    },
+    {
+     "text": "*libros* = *sfarim*."
+    }
+   ],
+   "answer": "*Hem rotsim licnot sfarim.*"
+  },
+  {
+   "title": "En el café",
+   "difficulty": "standard",
+   "problem": "Traducí: *Él bebe café con leche, pero sin azúcar.*",
+   "steps": [
+    {
+     "text": "*shoté* (m. sing.)."
+    },
+    {
+     "text": "\"con leche\" = *im jalav*."
+    },
+    {
+     "text": "\"pero sin azúcar\" = *aval bli sucar*."
+    }
+   ],
+   "answer": "*Hu shoté café im jalav, aval bli sucar.*"
+  },
+  {
+   "title": "Preguntar el motivo",
+   "difficulty": "exam",
+   "problem": "Traducí: *—¿Por qué no bebes (m.) cerveza? —Porque no me gusta beber alcohol.*",
+   "steps": [
+    {
+     "text": "*Lama atá lo shoté bira?*"
+    },
+    {
+     "text": "\"Porque\" = *ki*."
+    },
+    {
+     "text": "\"no me gusta beber\" se dice \"no amo beber\": *aní lo ohev lishtot*.",
+     "why": "*Ohev* + infinitivo = gustar hacer algo.",
+     "uses": [
+      "verbos-2"
+     ]
+    },
+    {
+     "text": "*alcohol*."
+    }
+   ],
+   "answer": "*—Lama atá lo shoté bira? —Ki aní lo ohev lishtot alcohol.*"
+  }
+ ],
+ "quiz": [
+  {
+   "type": "mcq",
+   "q": "¿En qué termina siempre el infinitivo del tercer grupo?",
+   "options": [
+    "-ot",
+    "-im",
+    "-et",
+    "-á"
+   ],
+   "answer": 0,
+   "why": "*lirtsot, lishtot, licnot…*",
+   "wrong": [
+    null,
+    "*-im* es masculino plural.",
+    "*-et* aparece en femeninos del segundo grupo.",
+    "*-á* es femenino singular."
+   ],
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "q": "Femenino singular de *rotsé*:",
+   "options": [
+    "rotsá",
+    "rotsévet",
+    "rotsot",
+    "rotsim"
+   ],
+   "answer": 0,
+   "why": "En el tercer grupo, *-é* → *-á*.",
+   "wrong": [
+    null,
+    "*-et* es típico del segundo grupo, no del tercero.",
+    "*Rotsot* es femenino plural.",
+    "*Rotsim* es masculino plural."
+   ],
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "q": "¿Con qué se responde *Madúa?*",
+   "options": [
+    "ki",
+    "she-",
+    "lama",
+    "im"
+   ],
+   "answer": 0,
+   "why": "*Ki* = porque.",
+   "wrong": [
+    null,
+    "*She-* = que (relativo).",
+    "*Lama* también pregunta *por qué*.",
+    "*Im* = con."
+   ],
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "q": "*Lihiot* se conjuga en presente: *hoé, hoá…*",
+   "answer": false,
+   "why": "*Lihiot* no se usa en presente.",
+   "difficulty": "easy"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "רוֹצֶה · רוֹצָה",
+   "back": "quiere (m. · f.)"
+  },
+  {
+   "front": "לִשְׁתּוֹת",
+   "back": "beber"
+  },
+  {
+   "front": "לָמָּה? / מַדּוּעַ?",
+   "back": "¿por qué?"
+  },
+  {
+   "front": "כִּי",
+   "back": "porque"
+  },
+  {
+   "front": "בְּלִי",
+   "back": "sin"
+  }
+ ],
+ "keyPoints": [
+  "Tercer grupo: raíz terminada en ה; *-é, -á, -im, -ot*.",
+  "Infinitivo siempre en *-ot*.",
+  "*Lama / madúa?* → *ki*.",
+  "*Lihiot* no tiene presente."
+ ]
+}
