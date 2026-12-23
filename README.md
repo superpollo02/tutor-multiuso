@@ -8,8 +8,12 @@ Repositorio de recursos instruccionales, presentaciones interactivas y libros de
 
 | Ruta | Descripción |
 | --- | --- |
-| `presentacion-estructura-tripartita.html` | Presentación interactiva en 16:9 (1920×1080) sobre la **Estructura Tripartita del Aula Virtual en Moodle** (*La Clase*, *La Lectura* y *La Práctica*). No requiere instalación ni compilación. |
-| `guion-estructura-tripartita.md` | Guión completo slide por slide (10 diapositivas) en Markdown para lectura, narración o impresión. |
+| `presentacion-estructura-tripartita-aula.html` | **Versión Aula (autoexplicable, sin guión):** 12 diapositivas interactivas 16:9 (`1920×1080`, 100% Zero-CDN / offline) con 23 fichas de drilldown, seguimiento de lectura, simuladores y trivia final aleatoria. |
+| `presentacion-estructura-tripartita-video.html` | **Versión Video (con guión):** misma experiencia interactiva de 12 diapositivas con panel de guión (`G`), duración estimada por slide (`~7:40 min` total), modo captura limpia (`H`) y checklist pre-grabación. |
+| `presentacion-estructura-tripartita.html` | Versión inicial (10 diapositivas) conservada como referencia. |
+| `build/build-presentations.js` | Generador único en Node.js que produce ambas versiones (`-aula.html` y `-video.html`) sincronizadas. |
+| `docs/fuente-estructura-tripartita.md` | Copia textual de referencia del documento fuente de la Estructura Tripartita del Aula Virtual. |
+| `guion-estructura-tripartita.md` | Guión completo slide por slide en Markdown para lectura, narración o impresión. |
 | `docs/MANUAL-DE-USO.md` | Guía rápida en español sobre cómo crear libros interactivos con *Teach Me Everything* (propósitos, estilos visuales, funciones y flujo de trabajo). |
 | `libros/hebreo-vol1/` | Libro interactivo **Hebreo desde cero · Volumen 1** (capítulos 1 a 10). Incluye `index.html`, `book.json`, `topics/*.json`, `gen.py` y `widgets/hebreo.js`. |
 | `kit-aula-nueva.zip` | Paquete empaquetado de la skill `kit-aula-nueva` (`SKILL.md`, `references/agents.yaml`, `references/tasks.yaml`). |
@@ -18,13 +22,24 @@ Repositorio de recursos instruccionales, presentaciones interactivas y libros de
 
 ## Cómo usar cada componente
 
-### 1. Presentación: Estructura Tripartita del Aula Virtual
-1. Abrí `presentacion-estructura-tripartita.html` directamente en un navegador moderno.
-2. Navegá entre las 10 diapositivas con las flechas del teclado (`←` / `→`), `Espacio`, `Re Pág` / `Av Pág` o los botones inferiores.
-3. Presioná **`G`** o hacé clic en **Guión [G]** para mostrar u ocultar el panel con el guión explicativo correspondiente a la diapositiva activa.
-4. Para imprimir o exportar a PDF, usá la función de impresión del navegador (`Ctrl+P` / `Cmd+P`): el estilo `@media print` acomoda una diapositiva 1920×1080 por página y oculta los controles y el panel de guión.
+### 1. Presentaciones interactivas: Estructura Tripartita del Aula Virtual
+Ambas versiones son **100% offline (Zero-CDN)**, mantienen relación de aspecto fija `1920×1080` e incluyen drilldowns internos, animaciones y simuladores en vivo:
 
-Los temas cubiertos en la presentación son: portada, visión general de los tres pilares, propósito pedagógico y andragógico, flujo instruccional completo, ajustes técnicos de *La Clase*, *La Lectura* y *La Práctica*, configuración general del aula en Moodle y articulación con el Examen Final Sumativo.
+- **Para publicar en Moodle / uso autónomo:** abrí `presentacion-estructura-tripartita-aula.html`.
+- **Para grabar en video con locución:** abrí `presentacion-estructura-tripartita-video.html`.
+- **Atajos de teclado:**
+  - `←` / `→`, `Espacio`, `Re Pág` / `Av Pág`: cambiar de diapositiva.
+  - `M`: abrir/cerrar índice visual rápido.
+  - `Esc`: cerrar ficha de drilldown o índice.
+  - `G` *(solo versión Video)*: mostrar u ocultar el panel de guión.
+  - `H` *(solo versión Video)*: modo pantalla limpia (oculta la barra inferior para grabar).
+- **Qué incluyen los simuladores:**
+  - *Órbita SVG animada* (Slide 1), *distribución ilustrativa de hitos* (Slide 3), *flujo paso a paso SVG* (Slide 4), *escala temporal y demo de ventana nueva* (Slide 5), *comparador de formatos de lectura* (Slide 6), *mini-juego Conectar Bloques + Multiple Choice* (Slide 7), *simulador anti-trampa con orden al azar y depuración de `P1`* (Slide 8), *comparador de formatos Moodle* (Slide 9), *simulador de candado 60%/70%* (Slide 10) y *checklist operativo filtrable guardado en `localStorage`* (Slide 11).
+- **Regenerar ambas versiones desde la fuente única:**
+  ```bash
+  node build/build-presentations.js
+  ```
+- **Impresión / PDF:** `Ctrl+P` / `Cmd+P` acomoda una diapositiva `1920×1080` por página ocultando controles y guión.
 
 ### 2. Libro interactivo: Hebreo desde cero · Volumen 1
 - **Lectura directa:** abrí `libros/hebreo-vol1/index.html` en la PC o en el celular.
