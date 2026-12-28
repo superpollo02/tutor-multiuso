@@ -12,6 +12,7 @@ Repositorio de recursos instruccionales, presentaciones interactivas y libros de
 | `presentacion-estructura-tripartita-video.html` | **Versión Video (con guión):** misma experiencia interactiva de 12 diapositivas con panel de guión (`G`), duración estimada por slide (`~7:40 min` total), modo captura limpia (`H`) y checklist pre-grabación. |
 | `presentacion-estructura-tripartita-narrada.html` | **Versión Narrada (voz en off):** basada en la versión Video, con 12 audios MP3 (`es-AR-TomasNeural`, `edge-tts`) embebidos en Base64, reproductor sincronizado (`P`), velocidad (`0.9x`–`1.25x`) y auto-avance. |
 | `presentacion-estructura-tripartita.html` | Versión inicial (10 diapositivas) conservada como referencia. |
+| `presentacion-instructivo-maquetador-narrada.html` | **Instructivo de uso del Maquetador HTML5:** 9 diapositivas (`1920×1080`, Zero-CDN) en paleta *Azul noche profundo* con narración neuronal (`es-AR-ElenaNeural`, Base64), subtítulos (`S`), fichas desplegables, mini-trivia y animaciones CSS accesibles. |
 | `build/build-presentations.js` | Generador único en Node.js que produce ambas versiones (`-aula.html` y `-video.html`) sincronizadas. |
 | `build/generate_narration.py` | Sintetiza los 12 audios MP3 con `edge-tts` (`es-AR-TomasNeural`) y genera `build/narration_b64.json`. |
 | `build/build-narrated.js` | Genera `presentacion-estructura-tripartita-narrada.html` a partir de `-video.html` y `narration_b64.json`. |
