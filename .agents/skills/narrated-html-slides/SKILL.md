@@ -42,9 +42,8 @@ Cuando se parte de una presentación HTML externa que no debe sobrescribirse:
    node build/build-narrated.js
    ```
    Inyecta los data URIs Base64, el reproductor en `.deck-controls` y engancha `showSlide` para sincronizar reproducción y auto-avance.
-3. **Verificación obligatoria:**
-   - Validar sintaxis JS con `new Function(scriptBody)`.
-   - Confirmar `slides === tracks` (`data:audio/mpeg;base64,`) y ausencia de `<script>`/`<link>` con `http(s)://`.
+3. **Verificación obligatoria (`offline-html-qa`):**
+   - Ejecutar la skill local `.agents/skills/offline-html-qa/SKILL.md` para validar sintaxis JS, ausencia de `<script>`/`<link>` con `http(s)://`, paridad `sections === tracks` (`data:audio/mpeg;base64,`), narraciones no genéricas y peso total (advertir si supera `10 MB`).
    - Verificar que el archivo `-video.html` original permanezca intacto.
 
 ## Catálogo de Paletas de Bajo Cansancio Ocular (Sans-Serif · Zero-CDN)
@@ -70,8 +69,13 @@ Usar pilas tipográficas del sistema (`'Segoe UI', system-ui, -apple-system, san
 
 ## Entrada desde `.ppt` / `.pptx` y Regla de Fidelidad
 - **Extracción de fuente:**
-  - `.pptx`: extraer títulos, textos, tablas, imágenes embebidas y **notas del orador** (base para `VIDEO_SCRIPTS`) mediante `python-pptx` (o flujos de `F:\proyectos antigrtavity\de ppt a moodle`).
+  - `.pptx`: extraer mediante `extract-pptx.py` (`python-pptx`) y recordar el esquema exacto de `extracted-slides.json`: cada slide tiene las claves `number`, `title`, `content` (lista de textos — **no** `text`), `images` (lista de dicts con `path`, `width`, `height`) y `notes` (notas del orador).
   - `.ppt` (legacy): convertir previamente a `.pptx` con LibreOffice (`soffice --headless --convert-to pptx`).
+  - **Optimización de imágenes:** si el HTML resultante con PNGs en Base64 supera `10 MB`, redimensionar/comprimir imágenes grandes (JPEG/WebP, máx. 1600 px) antes de embeberlas para mantener compatibilidad ágil con Moodle y móviles.
+  - **Calidad de guión desde notas del orador (flujo en 2 pasos):**
+    1. Exportar primero las notas extraídas en bruto a **`docs/notas-<nombre>.md`** para que el usuario las revise, edite y devuelva.
+    2. Recién con esas notas editadas por el usuario, transformarlas en el guión limpio en primera persona **`docs/guion-<nombre>.md`** (inspeccionando imágenes de slides sin notas) y pedir aprobación antes de generar MP3. Nunca sintetizar audio directo sobre notas en bruto con acotaciones (`"El orador..."`, `"Contenido visual:"`), apuntes sueltos o slides vacías, ni leer títulos/encabezados internos de las notas (ej. `"Bienvenida a los participantes..."`, `"El Flujo de Trabajo Completo"`).
+  - **Estándar de reproductor e índice:** usar los encabezados `## Slide N · <Título>` de `docs/guion-<nombre>.md` para poblar el Índice Rápido (`M`), dividir subtítulos (`S`) por oración sincronizada con `audio.currentTime / audio.duration` e incluir barra de progreso visual sobre la barra inferior.
 - **Regla obligatoria de pregunta previa (SOLO cuando el usuario adjunta `.ppt` o `.pptx`):**
   Antes de generar el HTML, preguntar con `ask_question` si desea:
   1. **Transformación 100% fiel:** convertir a HTML interactivo respetando el **100% del contenido**, sin modificar la secuencia, la cantidad ni el texto de las slides.
