@@ -1,42 +1,69 @@
-# 📘 Teach Me Everything: guía rápida
+# Manual de Uso e Instructivo Operativo (`tutor-multiuso`)
 
-Convierto un tema o tu material de estudio en un **libro interactivo**: un solo archivo HTML que se abre en el celular o en la PC, sin instalar nada.
+> Guía unificada para usuarios y agentes sobre cómo crear **presentaciones HTML5 narradas (16:9 Zero-CDN)** y **libros interactivos** en este repositorio.
 
-## Qué necesito de vos
-1. **Tema o material.** Un tema ("cómo funcionan los LLMs") o tus archivos: apuntes, PDF, diapositivas, programa, exámenes anteriores.
-2. **Para qué lo estudiás:**
-   | Propósito | Qué cambia |
-   |---|---|
-   | Examen | Trampas típicas, preguntas estilo examen, test cronometrado, hoja de repaso |
-   | Curso | Cobertura completa y ejercicios |
-   | Interés | Explicaciones amenas, sin presión de examen |
-   | Trabajo | Casos reales, decisiones prácticas, hoja de referencia |
-3. **Para quién es** (secundaria, universidad, autodidacta, oposición).
-4. **Estilo visual:** Moderno, Cuaderno o Biblioteca (después se puede cambiar).
-5. **Funciones:** *Por defecto* (todas) o *Personalizar*.
-6. **Si es para un examen:** el formato (secciones, puntaje, penalización, duración) o un examen anterior.
-7. **Cómo lo querés recibir:** archivo HTML, enlace en Antigravity, GitHub Pages (público) o la Study library abierta.
+---
 
-## Qué trae el libro
-- Tres niveles de explicación: **Simple**, **Detallado** y **ELI5** (como para un chico de 5 años).
-- Ejemplos resueltos paso a paso, de básico a difícil.
-- Gráficos, deslizadores, calculadoras y simulaciones.
-- Cuestionario por capítulo, que explica por qué cada respuesta incorrecta está mal.
-- Tarjetas con repetición espaciada.
-- Resumen de una página, mapa de temas y fuentes citadas.
-- Modo claro/oscuro; el progreso se guarda en el navegador.
+## Parte 1: Para Usuarios (Flujo Guiado y Accesible)
 
-## Cómo trabajo
-1. Te hago las preguntas que falten.
-2. Investigo o leo tu material y te muestro el **índice** (podés corregirlo).
-3. Escribo un capítulo por vez y verifico cálculos y respuestas con código.
-4. Armo el HTML, lo pruebo en tamaño celular y PC, y te lo entrego.
+No necesitás conocimientos de programación ni usar la terminal. El agente local del proyecto ([`tutor-maquetador.md`](../.agents/agents/tutor-maquetador.md)) sigue la regla [`flujo-accesible.md`](../.agents/rules/flujo-accesible.md) y te guía paso a paso:
 
-## Consejos
-- Empezá con un libro chico (3 o 4 temas); uno completo lleva bastante trabajo.
-- Si subís material propio, lo sigo en su orden y con su notación, y cito página o sección.
-- Para estudiar sin internet, pedí la **versión offline**.
-- Para cambiar algo después, pedilo: edito el contenido y regenero el libro.
+1. **Elegí qué querés hacer:**
+   - **Crear o actualizar una presentación con voz narrada** (para abrir en el navegador o subir a Moodle).
+   - **Diseñar o revisar un módulo educativo** (estructurado en Clase, Lectura y Práctica con *Kit Aula Nueva*).
+   - **Crear un libro interactivo** (estilo *Teach Me Everything*, con niveles Simple, Detallado y ELI5).
+2. **Respondé las 10 preguntas guiadas (una a la vez, con opción recomendada):**
+   - Tipo y densidad (narrada/orador vs. lectura).
+   - Público y tono.
+   - Extensión (5–6, 8–10 o 12+ diapositivas).
+   - Voz narradora, idioma y ritmo (`es-AR-ElenaNeural`, `es-AR-TomasNeural` o `es-MX-DaliaNeural`; `0.9x` / `1.0x` / `1.15x`).
+   - Estilo gráfico (6 opciones con **vista previa visual real obligatoria** antes de elegir).
+   - Animaciones (revelado progresivo para reducir fatiga visual, dinámicas o estática).
+   - Recursos gráficos y **drilldown clicable**.
+   - Subtítulos, interactividad y sonidos.
+   - Cierre interactivo (**micro-quiz / autoevaluación** o cierre informativo).
+   - Identidad (logo/colores) y destino (HTML único, PDF o SCORM 1.2).
+3. **Recibí el archivo listo:** el agente ejecuta todo internamente y te entrega el enlace directo para abrir con doble clic en tu navegador.
 
-## Para empezar
-Escribí, por ejemplo: *"Armame un libro sobre estadística básica para un examen de la facultad"*, o subí tus apuntes y decí *"ayudame a estudiar esto"*.
+### Atajos de teclado en las presentaciones narradas
+- `←` / `→` o `Espacio`: cambiar de diapositiva.
+- `P`: reproducir o pausar la narración.
+- `S`: mostrar u ocultar subtítulos.
+- `G`: abrir o cerrar el panel de guión.
+- `M`: abrir o cerrar el índice visual rápido (en presentaciones que lo incluyan).
+- `Esc`: cerrar paneles abiertos.
+- `Ctrl+P` / `Cmd+P`: imprimir o exportar a PDF sin barras de control.
+
+---
+
+## Parte 2: Para Agentes y Mantenimiento Técnico
+
+### 1. Contexto local del proyecto (`.agents/`)
+Este repositorio cuenta con configuración propia en `.agents/` (prioritaria sobre la global):
+- **Agente:** [`.agents/agents/tutor-maquetador.md`](../.agents/agents/tutor-maquetador.md)
+- **Regla:** [`.agents/rules/flujo-accesible.md`](../.agents/rules/flujo-accesible.md)
+- **Skills locales:** `.agents/skills/narrated-html-slides/SKILL.md` y `.agents/skills/kit-aula-nueva/SKILL.md`.
+
+### 2. Regenerar presentaciones del proyecto
+- **Estructura Tripartita (Aula + Video):**
+  ```powershell
+  node build/build-presentations.js
+  ```
+- **Estructura Tripartita Narrada:**
+  ```powershell
+  python build/generate_narration.py; if ($?) { node build/build-narrated.js }
+  ```
+- **Ingeniería de Prompts Docente (Narrada):**
+  ```powershell
+  python build/build_prompts_docente_narrada.py
+  ```
+- **Libros interactivos (`libros/hebreo-vol1/`):**
+  ```powershell
+  python libros/hebreo-vol1/gen.py
+  ```
+
+### 3. Reglas del entorno (Windows PowerShell 5.1)
+- No usar `&&` ni `||`; encadenar con `;` y verificar `$LASTEXITCODE` o `$?`.
+- Usar `npm.cmd` si `npm.ps1` está bloqueado.
+- **Zero-CDN obligatorio:** no enlazar fuentes, estilos o scripts externos en archivos destinados a uso offline o Moodle/SCORM.
+- **Caché de audio:** guardar los MP3 sintetizados en `build/audio_cache/<proyecto>/` y embeberlos como `data:audio/mpeg;base64,`.
