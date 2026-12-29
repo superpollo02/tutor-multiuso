@@ -66,6 +66,8 @@ Usar pilas tipográficas del sistema (`'Segoe UI', system-ui, -apple-system, san
 - **Animaciones suaves:** entrada escalonada (`staggered reveal`, `0.35s ease-out`, delay `60ms`–`90ms`), trazado SVG progresivo (`stroke-dashoffset`) y conteo numérico suave en cifras clave.
 - **Interactividad en diapositiva:** *drilldowns* (fichas expandibles al clic), comparadores/pestañas locales (ej. *Antes vs. Después*), mini-trivia de cierre con retroalimentación inmediata y resaltado sincronizado con `audio.currentTime / audio.duration`.
 - **Audio interactivo (Web Audio API):** síntesis procedural ligera (`AudioContext`, `gain` `0.06`–`0.12`, `40ms`–`120ms`) para *clicks* en drilldowns y *chimes* en respuestas correctas, sin MP3 externos y con botón `Mute SFX` para no competir con la narración.
+- **Patrón verificado de referencia (`build/build_curaduria_didactica_narrada.py`):** paleta *Gris niebla*, animaciones dinámicas con `@media (prefers-reduced-motion: reduce)`, drilldowns clicables + línea de tiempo + semáforo de formatos + micro-quiz final, controles completos con `SFX: ON/OFF` (opción 5 de Q8 en `tutor-maquetador.md`) y reutilización directa del logo institucional **EDUC·AI** (`LOGO_BANNER_SRC` y `SOCIAL_BANNER_SRC` en `build/build_notebooklm_narrada.py`, optimizados a JPEG Base64).
+- **Vista previa obligatoria de paletas:** antes de preguntar el estilo gráfico, enlazar siempre `build/style_previews.html`.
 
 ## Entrada desde `.ppt` / `.pptx` y Regla de Fidelidad
 - **Extracción de fuente:**

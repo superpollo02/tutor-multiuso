@@ -11,7 +11,8 @@ No necesitás conocimientos de programación ni usar la terminal. El agente loca
 1. **Elegí qué querés hacer:**
    - **Crear o actualizar una presentación con voz narrada** (para abrir en el navegador o subir a Moodle).
    - **Diseñar o revisar un módulo educativo** (estructurado en Clase, Lectura y Práctica con *Kit Aula Nueva*).
-   - **Crear un libro interactivo** (estilo *Teach Me Everything*, con niveles Simple, Detallado y ELI5).
+   - **Crear o actualizar un libro interactivo de estudio** (*Teach Me Everything* v2: HTML único **100% offline**, 3 niveles Simple/Detallado/ELI5, 8 estilos visuales y 4 herramientas de lectura).
+   - **Revisar o corregir un archivo existente** del proyecto.
 2. **Respondé las 10 preguntas guiadas (una a la vez, con opción recomendada):**
    - Tipo y densidad (narrada/orador vs. lectura).
    - Público y tono.
@@ -20,9 +21,16 @@ No necesitás conocimientos de programación ni usar la terminal. El agente loca
    - Estilo gráfico (6 opciones con **vista previa visual real obligatoria** antes de elegir).
    - Animaciones (revelado progresivo para reducir fatiga visual, dinámicas o estática).
    - Recursos gráficos y **drilldown clicable**.
-   - Subtítulos, interactividad y sonidos.
+   - Subtítulos, interactividad y sonidos (incluye **opción 5**: controles completos `S`/`G`/`M`/auto-avance/velocidad + efectos de sonido sutiles con `SFX: ON/OFF`).
    - Cierre interactivo (**micro-quiz / autoevaluación** o cierre informativo).
-   - Identidad (logo/colores) y destino (HTML único, PDF o SCORM 1.2).
+   - Identidad (logo/colores; el logo institucional **EDUC·AI** ya está disponible en `build/build_notebooklm_narrada.py` y `build/build_curaduria_didactica_narrada.py`) y destino (HTML único, PDF o SCORM 1.2).
+2b. **Si elegiste un libro interactivo (`teach-me-everything` v2), respondé estas preguntas guiadas (una a la vez):**
+   - Propósito y modo (*Estudio completo* vs. *Lectura pura Kit Aula Nueva* con `quizzes`/`flashcards`/`test` en `false` y `citations: true`).
+   - Público y nivel (universitario, secundario, autodidacta o examen competitivo).
+   - Estilo visual (**8 opciones**: `modern`, `notebook`, `library`, `high-contrast`, `chalkboard`, `newspaper`, `field-guide` o `poster`).
+   - Herramientas de lectura (`search`, `listen`, `backup`, `shortcuts`) y modo offline (**activado por defecto** con fuentes y KaTeX embebidos; `"offline": false` solo si pedís CDN).
+   - Patrón de examen (solo si aplica modo *Estudio completo* para un examen).
+   - Entrega final (archivo HTML único, enlace en Antigravity o GitHub Pages con confirmación previa).
 3. **Recibí el archivo listo:** el agente ejecuta todo internamente y te entrega el enlace directo para abrir con doble clic en tu navegador.
 
 ### Atajos de teclado en las presentaciones narradas
@@ -42,7 +50,9 @@ No necesitás conocimientos de programación ni usar la terminal. El agente loca
 Este repositorio cuenta con configuración propia en `.agents/` (prioritaria sobre la global):
 - **Agente:** [`.agents/agents/tutor-maquetador.md`](../.agents/agents/tutor-maquetador.md)
 - **Regla:** [`.agents/rules/flujo-accesible.md`](../.agents/rules/flujo-accesible.md)
-- **Skills locales:** `.agents/skills/narrated-html-slides/SKILL.md` y `.agents/skills/kit-aula-nueva/SKILL.md`.
+- **Skills locales (sincronizadas con `~/.gemini/config/skills/`):** `.agents/skills/narrated-html-slides/SKILL.md`, `.agents/skills/kit-aula-nueva/SKILL.md` y `.agents/skills/offline-html-qa/SKILL.md`.
+- **Skill de libros interactivos:** `teach-me-everything` v2 (global en `~/.gemini/config/skills/teach-me-everything/` y sincronizada en `teach-me-everything/teach-me-everything/`).
+- **Auditoría semanal programada:** `Auditoría semanal Tutor Multiuso (Skills y QA)` (`tutor-multiuso-skills-qa`, lunes `09:00` `America/Argentina/Buenos_Aires`), que verifica paridad SHA-256 de skills y ejecuta `offline-html-qa` sobre `presentacion-*-narrada.html`.
 
 ### 2. Regenerar presentaciones del proyecto
 - **Estructura Tripartita (Aula + Video):**
@@ -56,6 +66,10 @@ Este repositorio cuenta con configuración propia en `.agents/` (prioritaria sob
 - **Ingeniería de Prompts Docente (Narrada):**
   ```powershell
   python build/build_prompts_docente_narrada.py
+  ```
+- **Curaduría Didáctica con IA · Google NotebookLM (Narrada):**
+  ```powershell
+  python build/build_curaduria_didactica_narrada.py
   ```
 - **Libros interactivos (`libros/hebreo-vol1/`):**
   ```powershell

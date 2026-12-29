@@ -36,7 +36,7 @@ El flujo se divide en 3 agentes especializados con control de calidad cruzado:
      - Lectura corta: FAQ (~20 preguntas frecuentes).
      - Infografía de síntesis visual.
      - Lectura larga: PDFs del docente (bibliografía obligatoria).
-     - **Lectura interactiva (estándar universitario/posgrado):** Libro HTML autocontenido generado con `teach-me-everything` en modo *lectura pura* (`quizzes: false`, `flashcards: false`, `test: false`), con 3 niveles (`simple`, `detailed`, `eli5`), ejemplos resueltos paso a paso, interactivos y `citations: true` apuntando a la bibliografía obligatoria (ver `teach-me-everything/references/kit-aula-nueva-profile.md`).
+     - **Lectura interactiva (estándar universitario/posgrado):** Libro HTML autocontenido **100% offline** generado con `teach-me-everything` (v2) en modo *lectura pura* (`quizzes: false`, `flashcards: false`, `test: false`), con 3 niveles (`simple`, `detailed`, `eli5`), 8 estilos visuales disponibles (`modern` por defecto), herramientas de lectura (`search`, `listen`, `backup`, `shortcuts`), ejemplos resueltos paso a paso, interactivos y `citations: true` apuntando a la bibliografía obligatoria (ver `teach-me-everything/references/kit-aula-nueva-profile.md`).
   3. **La Práctica (Diseño Híbrido Universitario):**
      - **Formativa gamificada:** Consigna orientadora (haciendo referencia explícita a los videos), Trivia SCORM 1.2 Zero-CDN (contrarreloj, niveles de dificultad, sin numeración rígida) y Conecta Bloques (emparejamiento usando términos del glosario).
      - **Evaluación universitaria compleja:** Casos clínicos/aplicados, bancos verificados con `x-cram` en 6 tipos (`mcq`, `ox`, `short`, `calc` con tolerancia, `essay` y `code` con rúbrica analítica obligatoria) y feedback conceptual apto para barajado aleatorio en Moodle.
@@ -52,7 +52,7 @@ El flujo se divide en 3 agentes especializados con control de calidad cruzado:
   4. Examen final sumativo con **acceso condicionado (candado)**.
   5. **Compuerta 1 (`x-cram verify`):** 100% de ítems evaluativos en estado `verified` (`blind_solve` + `source_support` con citas `(archivo, página)`).
   6. **Compuerta 2 (`skill-quality-audit-validator`):** Índice de Calidad >= 70/100 (`APPROVED`, 0 errores críticos, anti-slop) antes de exportar con `studio_cli.py export-bridge` / `skill-scorm-gift-exporter` / `tiza`.
-  7. **Compuerta Lectura Interactiva (`teach-me-everything`):** `build.py` con 0 errores/advertencias, `check_book.py` OK en escritorio y celular, y HTML autocontenido (con `--offline` si usa KaTeX) subido como recurso Archivo en Moodle.
+  7. **Compuerta Lectura Interactiva (`teach-me-everything` v2):** `build.py` con 0 errores/advertencias (modo offline/Zero-CDN nativo: fuentes y KaTeX embebidos automáticamente con `"offline": true`, sin flag `--offline`), `check_book.py` OK en escritorio y celular (opcional si Playwright está instalado), y HTML autocontenido subido como recurso Archivo en Moodle.
 
 ---
 
@@ -61,7 +61,7 @@ El flujo se divide en 3 agentes especializados con control de calidad cruzado:
 | Etapa | Skill / Herramienta | Rol en Aula Nueva |
 |---|---|---|
 | **Ingesta y Auditoría** | `skill-ingestion-parser`, `x-tutor` | Sanitización sin PII, indexación por páginas, detección de huecos (`stats`) y repetidas (`repeats`). |
-| **Lectura Interactiva** | `teach-me-everything` | Libro HTML autocontenido por unidad en modo lectura pura (3 niveles, ejemplos paso a paso, interactivos, citas), validado con `build.py` y `check_book.py`. |
+| **Lectura Interactiva** | `teach-me-everything` (v2) | Libro HTML autocontenido 100% offline por unidad en modo lectura pura (3 niveles, 8 estilos, `search`/`listen`/`backup`/`shortcuts`, ejemplos paso a paso, interactivos, citas), validado con `build.py` y `check_book.py` (opcional). |
 | **Diseño y Banco** | `x-cram`, `exam-studio-coach` | Blueprint equilibrado, redacción en 6 tipos (`mcq`, `ox`, `short`, `calc`, `essay`, `code`) y rúbricas analíticas. |
 | **Doble Compuerta QA** | `x-cram verify`, `skill-quality-audit-validator`, `skill-weighting-calculator` | Verificación independiente (`blind_solve` + `source_support`), auditoría anti-slop (>= 70/100) y cálculo de corte (`60%`/`70%`/`80%`). |
 | **Exportación Moodle** | `studio_cli.py export-bridge`, `skill-scorm-gift-exporter`, `docx`, `tiza` | Salida determinística a `moodle.gift.txt` (con `$CATEGORY:`), `SCORM 1.2` Zero-CDN (sin `masteryscore`), Word `.docx` y publicación directa en Moodle. |
